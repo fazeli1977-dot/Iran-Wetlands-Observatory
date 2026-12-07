@@ -2,6 +2,7 @@
 
 **Open-Science Bilingual (`EN-LTR` / `FA-RTL`) WebGIS, Sentinel-2 & ERA5 Eco-Hydrological Observatory, Conditional AI Scenario Engine & Offline Android Field APK for All 28 Official Iranian Ramsar Wetlands (`IR36`-`IR2601`)**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945565.svg)](https://doi.org/10.5281/zenodo.24945565)
 [![Live WebGIS](https://img.shields.io/badge/Live_WebGIS-Cloudflare_Pages-0b5d7a?style=for-the-badge&logo=cloudflare)](https://iran-wetlands-observatory.pages.dev) [![Workers AI](https://img.shields.io/badge/Edge_AI-Workers_AI-f38020?style=for-the-badge&logo=cloudflare)](https://iwo-ai-diagnostic-gateway.fazeli1977-cf.workers.dev/api/health) [![Android APK](https://img.shields.io/badge/Android_APK-v1.0.0_(96.1_MiB)-2ea44f?style=for-the-badge&logo=android)](https://github.com/fazeli1977-dot/Iran-Wetlands-Observatory/releases/latest) [![RSIS 28 Sites](https://img.shields.io/badge/Ramsar_RSIS-28_Sites_(1.49M_ha)-1d4ed8?style=for-the-badge)](docs/RAMSAR_28_SITES_SCIENTIFIC_REGISTRY.md) [![MIT License](https://img.shields.io/badge/License-MIT-334155?style=for-the-badge)](LICENSE)
 
 ![IWO Social Preview](docs/screenshots/social-preview-1280x640.png)
