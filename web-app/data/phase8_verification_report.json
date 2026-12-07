@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "8.2.0",
+  "verifiedAtUtc": "2026-12-06T15:49:47Z",
+  "sitesEvaluatedCount": 28,
+  "phase8ModulesCompleted": [
+    "src/types/phase8Diagnostics.ts",
+    "src/data/phase8AiBaselineStore.ts",
+    "workers/ai-gateway/src/index.ts",
+    "src/services/aiDiagnosticsService.ts",
+    "src/styles/phase8-diagnostics-methodology.css",
+    "src/pages/AiDiagnosticPage.tsx",
+    "src/pages/MethodologySourcesPage.tsx",
+    "vite.config.ts"
+  ],
+  "routerDeepLinkUpdated": false,
+  "step2BytesWritten": 116716,
+  "filesAuditedUtf8Clean": 78,
+  "zeroMockPolicyVerified": true,
+  "conditionalScenarioDisclaimerEnforced": true
+}

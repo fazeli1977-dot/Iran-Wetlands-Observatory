@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Iran Wetlands Observatory">
+  <defs>
+    <radialGradient id="iwoBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#0b5d7a" />
+      <stop offset="100%" stop-color="#091d2c" />
+    </radialGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#iwoBg)" />
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#4cc3e8" stroke-opacity="0.55" stroke-width="2.5" />
+  <circle cx="75" cy="48" r="8.5" fill="#4ad295" />
+  <path d="M27 68 Q45 59 64 68 T101 68" fill="none" stroke="#4cc3e8" stroke-width="5.5" stroke-linecap="round" />
+  <path d="M29 80 Q46 72 64 80 T99 80" fill="none" stroke="#4ad295" stroke-width="5" stroke-linecap="round" />
+  <path d="M35 91 Q50 84 64 91 T93 91" fill="none" stroke="#e6f1f8" stroke-width="4.5" stroke-linecap="round" />
+</svg>

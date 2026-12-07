@@ -1,0 +1,1968 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "Phase 4 — Validated GIS Layers & Official Static Registration Maps",
+  "generated_at_utc": "2026-12-05T18:57:22Z",
+  "scientific_policies_enforced": {
+    "zero_synthetic_geometry": true,
+    "critical_v_idris_join_rule_enforced": true,
+    "rfc7946_right_hand_winding": true,
+    "strict_neighbor_separation": true,
+    "full_cryptographic_provenance": true
+  },
+  "summary": {
+    "total_iran_ramsar_sites": 28,
+    "official_total_area_ha": 1494451.18,
+    "official_polygon_site_count": 12,
+    "official_point_only_site_count": 16,
+    "polygon_site_codes": [
+      "IR36",
+      "IR40",
+      "IR42",
+      "IR46",
+      "IR47",
+      "IR51",
+      "IR1109",
+      "IR1308",
+      "IR1940",
+      "IR2369",
+      "IR2558",
+      "IR2601"
+    ],
+    "point_only_site_codes": [
+      "IR37",
+      "IR38",
+      "IR39",
+      "IR41",
+      "IR43",
+      "IR44",
+      "IR45",
+      "IR48",
+      "IR49",
+      "IR50",
+      "IR52",
+      "IR53",
+      "IR1006",
+      "IR1015",
+      "IR1939",
+      "IR2539"
+    ],
+    "polygons_cross_validated_in_sites_zip": 6,
+    "neighboring_context_polygon_count": 8,
+    "total_static_map_files": 27,
+    "static_map_format_breakdown": {
+      "PDF": 20,
+      "JPG": 5,
+      "BMP": 1,
+      "PNG": 1
+    },
+    "sites_with_static_map_count": 24,
+    "sites_without_standalone_static_map_count": 4,
+    "sites_without_standalone_static_map_codes": [
+      "IR38",
+      "IR39",
+      "IR42",
+      "IR2539"
+    ],
+    "archive2_total_files_audited": 46
+  },
+  "layers": {
+    "iran_ramsar_polygons_12.geojson": {
+      "filename": "iran_ramsar_polygons_12.geojson",
+      "public_url": "/data/gis/iran_ramsar_polygons_12.geojson",
+      "processed_path": "data/processed/gis/iran_ramsar_polygons_12.geojson",
+      "feature_count": 12,
+      "byte_size": 282041,
+      "sha256": "2b97d1f01a4919ad6fd5042f4ac1b58e1248a6e687eb20c6a611388349d88265",
+      "crs": "EPSG:4326"
+    },
+    "iran_ramsar_points_28.geojson": {
+      "filename": "iran_ramsar_points_28.geojson",
+      "public_url": "/data/gis/iran_ramsar_points_28.geojson",
+      "processed_path": "data/processed/gis/iran_ramsar_points_28.geojson",
+      "feature_count": 28,
+      "byte_size": 38303,
+      "sha256": "41ca26e15f1b7adf971288d8bf2b405611c1c247c35ecef0890e324e27e4147f",
+      "crs": "EPSG:4326"
+    },
+    "iran_ramsar_points_16_no_polygon.geojson": {
+      "filename": "iran_ramsar_points_16_no_polygon.geojson",
+      "public_url": "/data/gis/iran_ramsar_points_16_no_polygon.geojson",
+      "processed_path": "data/processed/gis/iran_ramsar_points_16_no_polygon.geojson",
+      "feature_count": 16,
+      "byte_size": 23594,
+      "sha256": "599608ecb23374c46ac7bda072bbf665b49942bbd185a7e9e6110a7d199964c3",
+      "crs": "EPSG:4326"
+    },
+    "neighboring_transboundary_context_8.geojson": {
+      "filename": "neighboring_transboundary_context_8.geojson",
+      "public_url": "/data/gis/neighboring_transboundary_context_8.geojson",
+      "processed_path": "data/processed/gis/neighboring_transboundary_context_8.geojson",
+      "feature_count": 8,
+      "byte_size": 128805,
+      "sha256": "0acb526930d225cec604fb5e8e30457d2edbd8670a8f7fb818c8b6e616ca8702",
+      "crs": "EPSG:4326"
+    }
+  },
+  "sites": [
+    {
+      "site_code": "IR36",
+      "ramsar_site_no": 36,
+      "name_en": "Miankaleh Peninsula, Gorgan Bay and Lapoo-Zaghmarz Ab-bandan",
+      "name_fa": "شبه‌جزیره میانکاله، خلیج گرگان و آب‌بندان لپو-زاغمرز",
+      "province_en": "Mazandaran",
+      "province_fa": "مازندران و گلستان",
+      "official_area_ha": 100000.0,
+      "official_point": {
+        "longitude": 53.697212,
+        "latitude": 36.827674,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 179,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 128,
+        "computed_geodesic_area_ha": 95874.9,
+        "area_delta_pct": -4.13,
+        "bbox": [
+          53.259477,
+          36.727533,
+          54.049479,
+          36.967847
+        ],
+        "representative_point": [
+          53.72315,
+          36.814885
+        ],
+        "cross_validated_in_sites_zip": true,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Miankaleh Peninsula, Gorgan Bay and Lapoo-Zaghmarz Ab-bandan/features_param_idrvis.zip",
+        "shp_sha256": "ddb717b1bd5b85566c70875142efb21a027d4abb173d346b77f9cb5cee094486",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Cross-validated against global GeoNode sites.zip (v_idris=179): 100% identical vertices (delta=0.0°).",
+          "Official RSIS tabular area (100,000.00 ha) is historically rounded compared to geodesic polygon area (95,874.90 ha; -4.13%)."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "تطبیق متقابل با شیپ‌فایل جهانی sites.zip (شناسه داخلی v_idris=179): انطباق صددرصدی تمام رئوس (اختلاف ۰٫۰ درجه).",
+          "مساحت ثبتی جدول RSIS (100,000.00 هکتار) نسبت به مساحت ژئودتیک پلیگون رسمی (95,874.90 هکتار؛ -4.13٪) دارای گردشدگی تاریخی ثبت است."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR36_MAP_1",
+          "site_code": "IR36",
+          "ramsar_site_no": 36,
+          "title_en": "Miankaleh Peninsula, Gorgan Bay and Lapoo-Zaghmarz Ab-bandan — Official Registration Map (IR36map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — شبه‌جزیره میانکاله، خلیج گرگان و آب‌بندان لپو-زاغمرز (IR36map)",
+          "public_url": "/maps/official/IR36/IR36map.pdf",
+          "web_preview_url": "/maps/official/IR36/IR36map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 250212,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "d19c6f12d5912c5a298148d5aa909e77b3332ddc60ece49319cbc3fd9bf5c170",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Miankaleh Peninsula, Gorgan Bay and Lapoo-Zaghmarz Ab-bandan/IR36map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR37",
+      "ramsar_site_no": 37,
+      "name_en": "Lake Parishan and Dasht-e-Arjan",
+      "name_fa": "دریاچه پریشان و دشت ارژن",
+      "province_en": "Fars",
+      "province_fa": "فارس",
+      "official_area_ha": 6200.0,
+      "official_point": {
+        "longitude": 52.0,
+        "latitude": 29.5,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR37_MAP_1",
+          "site_code": "IR37",
+          "ramsar_site_no": 37,
+          "title_en": "Lake Parishan and Dasht-e-Arjan — Official Registration Map (IR37map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دریاچه پریشان و دشت ارژن (IR37map)",
+          "public_url": "/maps/official/IR37/IR37map.pdf",
+          "web_preview_url": "/maps/official/IR37/IR37map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 381878,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 2,
+          "sha256": "ed11554ff46e4d0a603aef4d35fc8d1d6cd510fe05489841e75ed74979af232d",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Lake Parishan and Dasht-e-Arjan/IR37map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR38",
+      "ramsar_site_no": 38,
+      "name_en": "Lake Urmia [or Orumiyeh]",
+      "name_fa": "دریاچه ارومیه",
+      "province_en": "West Azarbaijan",
+      "province_fa": "آذربایجان غربی و آذربایجان شرقی",
+      "official_area_ha": 483000.0,
+      "official_point": {
+        "longitude": 45.5,
+        "latitude": 37.5,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": false,
+      "static_map_count": 0,
+      "static_maps": [],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited.",
+        "No standalone static map file (PDF/JPG/PNG/BMP) in maps archive; documented via RSIS tabular/RIS dossier."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است.",
+        "فایل نقشه ثابت مستقل در آرشیو نقشه‌ها موجود نیست؛ مستندسازی از طریق جدول مرجع RSIS و پرونده RIS انجام شده است."
+      ]
+    },
+    {
+      "site_code": "IR39",
+      "ramsar_site_no": 39,
+      "name_en": "Neiriz Lakes & Kamjan Marshes",
+      "name_fa": "دریاچه‌های نی‌ریز (بختگان و طشک) و باتلاق‌های کمجان",
+      "province_en": "Fars",
+      "province_fa": "فارس",
+      "official_area_ha": 108000.0,
+      "official_point": {
+        "longitude": 53.5,
+        "latitude": 29.666667,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": false,
+      "static_map_count": 0,
+      "static_maps": [],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited.",
+        "No standalone static map file (PDF/JPG/PNG/BMP) in maps archive; documented via RSIS tabular/RIS dossier."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است.",
+        "فایل نقشه ثابت مستقل در آرشیو نقشه‌ها موجود نیست؛ مستندسازی از طریق جدول مرجع RSIS و پرونده RIS انجام شده است."
+      ]
+    },
+    {
+      "site_code": "IR40",
+      "ramsar_site_no": 40,
+      "name_en": "Anzali Wetland",
+      "name_fa": "تالاب انزلی (مجموعه تالابی انزلی)",
+      "province_en": "Gilan Province",
+      "province_fa": "گیلان",
+      "official_area_ha": 19500.0,
+      "official_point": {
+        "longitude": 49.411461,
+        "latitude": 37.440446,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 47231915,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 3348,
+        "computed_geodesic_area_ha": 19481.69,
+        "area_delta_pct": -0.09,
+        "bbox": [
+          49.23819,
+          37.372913,
+          49.607047,
+          37.536396
+        ],
+        "representative_point": [
+          49.39701,
+          37.450187
+        ],
+        "cross_validated_in_sites_zip": false,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Anzali Wetland/features_param_idrvis.zip",
+        "shp_sha256": "d2ea29f30fa661eccc802654ecabe11bab7cb440d49f5dc0c3d57cd04612e7c5",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Updated RSIS boundary edition (v_idris=47231915, published 2023-04-13) newer than legacy sites.zip snapshot."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "نسخه به‌روز مرز رسمی RSIS (v_idris=47231915، انتشار 2023-04-13) جدیدتر از اسنپ‌شات قدیمی sites.zip."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR40_MAP_1",
+          "site_code": "IR40",
+          "ramsar_site_no": 40,
+          "title_en": "Anzali Wetland — Official Registration Map (IR40_map180515)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب انزلی (مجموعه تالابی انزلی) (IR40_map180515)",
+          "public_url": "/maps/official/IR40/IR40_map180515.jpg",
+          "web_preview_url": "/maps/official/IR40/IR40_map180515.jpg",
+          "detected_format": "JPG",
+          "mime_type": "image/jpeg",
+          "byte_size": 3781422,
+          "width_px": 6023,
+          "height_px": 3897,
+          "page_count": 1,
+          "sha256": "8066a1a5589f73da808098c26bf2d0a5bd302c7f7384d66282174e5a87f76fe6",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Anzali Wetland/IR40_map180515.jpg",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR41",
+      "ramsar_site_no": 41,
+      "name_en": "Shadegan Marshes & mudflats of Khor-al Amaya & Khor Musa",
+      "name_fa": "تالاب شادگان و پهنه‌های گِلی خورالامیه و خورموسی",
+      "province_en": "Khuzestan",
+      "province_fa": "خوزستان",
+      "official_area_ha": 400000.0,
+      "official_point": {
+        "longitude": 48.75,
+        "latitude": 30.5,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR41_MAP_1",
+          "site_code": "IR41",
+          "ramsar_site_no": 41,
+          "title_en": "Shadegan Marshes & mudflats of Khor-al Amaya & Khor Musa — Official Registration Map (IR41map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب شادگان و پهنه‌های گِلی خورالامیه و خورموسی (IR41map)",
+          "public_url": "/maps/official/IR41/IR41map.pdf",
+          "web_preview_url": "/maps/official/IR41/IR41map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 131669,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "2c8c2c110def7d22cf35127fd46ab0527913fbb1e7091b3420589ba6f43d2bfd",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Shadegan Marshes & mudflats of Khor-al Amaya & Khor Musa/IR41map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR42",
+      "ramsar_site_no": 42,
+      "name_en": "Hamun-e-Saberi & Hamun-e-Helmand",
+      "name_fa": "هامون صابری و هامون هیرمند",
+      "province_en": "Seistan & Baluchistan",
+      "province_fa": "سیستان و بلوچستان",
+      "official_area_ha": 50000.0,
+      "official_point": {
+        "longitude": 61.254341,
+        "latitude": 31.235753,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 185,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 54,
+        "computed_geodesic_area_ha": 53997.53,
+        "area_delta_pct": 8.0,
+        "bbox": [
+          61.14835,
+          31.003182,
+          61.374178,
+          31.444389
+        ],
+        "representative_point": [
+          61.25859,
+          31.252845
+        ],
+        "cross_validated_in_sites_zip": true,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Hamun-e-Saberi & Hamun-e-Helmand/features_param_idrvis.zip",
+        "shp_sha256": "2b5ebf6b07955bf2b83c0d7eef7e20ea53f4dc353e2f7148029b7ccdd96dbd5a",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Cross-validated against global GeoNode sites.zip (v_idris=185): 100% identical vertices (delta=0.0°).",
+          "Official RSIS tabular area (50,000.00 ha) is historically rounded compared to geodesic polygon area (53,997.53 ha; +8.00%)."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "تطبیق متقابل با شیپ‌فایل جهانی sites.zip (شناسه داخلی v_idris=185): انطباق صددرصدی تمام رئوس (اختلاف ۰٫۰ درجه).",
+          "مساحت ثبتی جدول RSIS (50,000.00 هکتار) نسبت به مساحت ژئودتیک پلیگون رسمی (53,997.53 هکتار؛ +8.00٪) دارای گردشدگی تاریخی ثبت است."
+        ]
+      },
+      "has_static_map": false,
+      "static_map_count": 0,
+      "static_maps": [],
+      "data_gap_notes_en": [
+        "No standalone static map file (PDF/JPG/PNG/BMP) in maps archive; documented via RSIS tabular/RIS dossier."
+      ],
+      "data_gap_notes_fa": [
+        "فایل نقشه ثابت مستقل در آرشیو نقشه‌ها موجود نیست؛ مستندسازی از طریق جدول مرجع RSIS و پرونده RIS انجام شده است."
+      ]
+    },
+    {
+      "site_code": "IR43",
+      "ramsar_site_no": 43,
+      "name_en": "Lake Kobi",
+      "name_fa": "دریاچه قوبی (کوبی)",
+      "province_en": "East Azarbaijan",
+      "province_fa": "آذربایجان غربی",
+      "official_area_ha": 1200.0,
+      "official_point": {
+        "longitude": 45.5,
+        "latitude": 36.95,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR43_MAP_1",
+          "site_code": "IR43",
+          "ramsar_site_no": 43,
+          "title_en": "Lake Kobi — Official Registration Map (IR43map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دریاچه قوبی (کوبی) (IR43map)",
+          "public_url": "/maps/official/IR43/IR43map.pdf",
+          "web_preview_url": "/maps/official/IR43/IR43map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 239706,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "cb410b165feb35b43193fe6be5a246664f59f3348504495b57871e8dc8692244",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Lake Kobi/IR43map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR44",
+      "ramsar_site_no": 44,
+      "name_en": "Hamun-e-Puzak, south end",
+      "name_fa": "بخش جنوبی هامون پوزک",
+      "province_en": "Seistan & Baluchistan",
+      "province_fa": "سیستان و بلوچستان",
+      "official_area_ha": 10000.0,
+      "official_point": {
+        "longitude": 61.75,
+        "latitude": 31.333333,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR44_MAP_1",
+          "site_code": "IR44",
+          "ramsar_site_no": 44,
+          "title_en": "Hamun-e-Puzak, south end — Official Registration Map (IR44map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — بخش جنوبی هامون پوزک (IR44map)",
+          "public_url": "/maps/official/IR44/IR44map.pdf",
+          "web_preview_url": "/maps/official/IR44/IR44map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 428568,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 2,
+          "sha256": "e1c446277786639a79cc7bc30e0083c6badf95a6135e500c4f9d0a86b8ecbe5e",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Hamun-e-Puzak, south end/IR44map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR45",
+      "ramsar_site_no": 45,
+      "name_en": "Shurgol, Yadegarlu & Dorgeh Sangi Lakes",
+      "name_fa": "دریاچه‌های شورگل، یادگارلو و درگه‌سنگی",
+      "province_en": "East Azarbaijan",
+      "province_fa": "آذربایجان غربی",
+      "official_area_ha": 2500.0,
+      "official_point": {
+        "longitude": 45.5,
+        "latitude": 37.0,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR45_MAP_1",
+          "site_code": "IR45",
+          "ramsar_site_no": 45,
+          "title_en": "Shurgol, Yadegarlu & Dorgeh Sangi Lakes — Official Registration Map (IR45map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دریاچه‌های شورگل، یادگارلو و درگه‌سنگی (IR45map)",
+          "public_url": "/maps/official/IR45/IR45map.pdf",
+          "web_preview_url": "/maps/official/IR45/IR45map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 243784,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "1ecfbccdea8b6f3e2abde46830dac6d3717146bcd8a7fb79c02c56af15ea6d32",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Shurgol, Yadegarlu & Dorgeh Sangi Lakes/IR45map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR46",
+      "ramsar_site_no": 46,
+      "name_en": "Bujagh National Park",
+      "name_fa": "پارک ملی بوجاق",
+      "province_en": "Guilan",
+      "province_fa": "گیلان",
+      "official_area_ha": 3433.0,
+      "official_point": {
+        "longitude": 49.933978,
+        "latitude": 37.452096,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 47321469,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 307,
+        "computed_geodesic_area_ha": 3432.62,
+        "area_delta_pct": -0.01,
+        "bbox": [
+          49.861791,
+          37.414293,
+          50.000856,
+          37.481979
+        ],
+        "representative_point": [
+          49.933896,
+          37.440174
+        ],
+        "cross_validated_in_sites_zip": false,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Bujagh National Park/features_param_idrvis.zip",
+        "shp_sha256": "867c80149bad5582609ff599faa0c0c82959798c7ea0ba80727cdac863007677",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Updated RSIS boundary edition (v_idris=47321469, published 2022-06-30) newer than legacy sites.zip snapshot."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "نسخه به‌روز مرز رسمی RSIS (v_idris=47321469، انتشار 2022-06-30) جدیدتر از اسنپ‌شات قدیمی sites.zip."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR46_MAP_1",
+          "site_code": "IR46",
+          "ramsar_site_no": 46,
+          "title_en": "Bujagh National Park — Official Registration Map (IR46_map210116)",
+          "title_fa": "نقشه رسمی ثبت رامسر — پارک ملی بوجاق (IR46_map210116)",
+          "public_url": "/maps/official/IR46/IR46_map210116.jpg",
+          "web_preview_url": "/maps/official/IR46/IR46_map210116.jpg",
+          "detected_format": "JPG",
+          "mime_type": "image/jpeg",
+          "byte_size": 902926,
+          "width_px": 1170,
+          "height_px": 1653,
+          "page_count": 1,
+          "sha256": "633f024f51188153235f2e547a63009395c3d5059c87f7d293453ba3570262a8",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Bujagh National Park/IR46_map210116.jpg",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR47",
+      "ramsar_site_no": 47,
+      "name_en": "Amirkelayeh Lake",
+      "name_fa": "تالاب (دریاچه) امیرکلایه",
+      "province_en": "Guilan",
+      "province_fa": "گیلان",
+      "official_area_ha": 1131.6,
+      "official_point": {
+        "longitude": 50.18754,
+        "latitude": 37.343668,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 47323432,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 4312,
+        "computed_geodesic_area_ha": 1131.85,
+        "area_delta_pct": 0.02,
+        "bbox": [
+          50.164548,
+          37.316536,
+          50.20654,
+          37.371435
+        ],
+        "representative_point": [
+          50.188173,
+          37.341352
+        ],
+        "cross_validated_in_sites_zip": false,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/amirkelayeh lake/features_param_idrvis.zip",
+        "shp_sha256": "dcb3b043e18fe1127fd27faf41fb7533c60a595ca8cd4c21c44aa21a758b777d",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Updated RSIS boundary edition (v_idris=47323432, published 2022-06-30) newer than legacy sites.zip snapshot."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "نسخه به‌روز مرز رسمی RSIS (v_idris=47323432، انتشار 2022-06-30) جدیدتر از اسنپ‌شات قدیمی sites.zip."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR47_MAP_1",
+          "site_code": "IR47",
+          "ramsar_site_no": 47,
+          "title_en": "Amirkelayeh Lake — Official Registration Map (IR47_map210116_1)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب (دریاچه) امیرکلایه (IR47_map210116_1)",
+          "public_url": "/maps/official/IR47/IR47_map210116_1.jpg",
+          "web_preview_url": "/maps/official/IR47/IR47_map210116_1.jpg",
+          "detected_format": "JPG",
+          "mime_type": "image/jpeg",
+          "byte_size": 4476117,
+          "width_px": 2500,
+          "height_px": 3750,
+          "page_count": 1,
+          "sha256": "a79d27e36e592074d849e6e3301360168d93e02b0b907fcca8e808269883133f",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/amirkelayeh lake/IR47_map210116_1.jpg",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR48",
+      "ramsar_site_no": 48,
+      "name_en": "Lake Gori",
+      "name_fa": "دریاچه قوری‌گل (گوری)",
+      "province_en": "East Azarbaijan",
+      "province_fa": "آذربایجان شرقی",
+      "official_area_ha": 120.0,
+      "official_point": {
+        "longitude": 46.7,
+        "latitude": 37.916667,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR48_MAP_1",
+          "site_code": "IR48",
+          "ramsar_site_no": 48,
+          "title_en": "Lake Gori — Official Registration Map (IR48map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دریاچه قوری‌گل (گوری) (IR48map)",
+          "public_url": "/maps/official/IR48/IR48map.pdf",
+          "web_preview_url": "/maps/official/IR48/IR48map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 129902,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "13aea0d8548a8f36da0c3b757a546eef5fa1e87f126171a759f1c782a7cf5025",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Lake Gori/IR48map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR49",
+      "ramsar_site_no": 49,
+      "name_en": "Alagol, Ulmagol and Ajigol Lakes",
+      "name_fa": "دریاچه‌های آلاگل، آلماگل و آجی‌گل",
+      "province_en": "Mazandaran",
+      "province_fa": "گلستان",
+      "official_area_ha": 1400.0,
+      "official_point": {
+        "longitude": 54.583333,
+        "latitude": 37.35,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR49_MAP_1",
+          "site_code": "IR49",
+          "ramsar_site_no": 49,
+          "title_en": "Alagol, Ulmagol and Ajigol Lakes — Official Registration Map (IR49map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دریاچه‌های آلاگل، آلماگل و آجی‌گل (IR49map)",
+          "public_url": "/maps/official/IR49/IR49map.pdf",
+          "web_preview_url": "/maps/official/IR49/IR49map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 576518,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 2,
+          "sha256": "d5f5dd3fe9e861a7a541abe3b252b6c88d07b46b86ccb472da8cff381edf8188",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Alagol, Ulmagol and Ajigol Lakes/IR49map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR50",
+      "ramsar_site_no": 50,
+      "name_en": "Khuran Straits",
+      "name_fa": "تنگه خوران (جنگل‌های حرا)",
+      "province_en": "Bandar-e Abbas",
+      "province_fa": "هرمزگان",
+      "official_area_ha": 100000.0,
+      "official_point": {
+        "longitude": 55.666667,
+        "latitude": 26.75,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR50_MAP_1",
+          "site_code": "IR50",
+          "ramsar_site_no": 50,
+          "title_en": "Khuran Straits — Official Registration Map (IR50map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تنگه خوران (جنگل‌های حرا) (IR50map)",
+          "public_url": "/maps/official/IR50/IR50map.pdf",
+          "web_preview_url": "/maps/official/IR50/IR50map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 477459,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 2,
+          "sha256": "3d6c0bd8157af027d8d94d536628a02feeb7ca1692db9dc828ac7b6c18f91d20",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Khuran Straits/IR50map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR51",
+      "ramsar_site_no": 51,
+      "name_en": "Deltas of Rud-e-Shur, Rud-e-Shirin and Rud-e-Minab",
+      "name_fa": "دلتای رود شور، رود شیرین و رود میناب",
+      "province_en": "Hormuzgan",
+      "province_fa": "هرمزگان",
+      "official_area_ha": 45000.0,
+      "official_point": {
+        "longitude": 56.754657,
+        "latitude": 27.091552,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 194,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 825,
+        "computed_geodesic_area_ha": 46781.73,
+        "area_delta_pct": 3.96,
+        "bbox": [
+          56.370991,
+          26.873654,
+          56.98194,
+          27.192708
+        ],
+        "representative_point": [
+          56.748355,
+          27.071684
+        ],
+        "cross_validated_in_sites_zip": true,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Deltas of Rud-e-Shur, Rud-e-Shirin and Rud-e-Minab/features_param_idrvis.zip",
+        "shp_sha256": "b99f083e2cdc6d35bb5cf223a37ef65f5516a55cd3b501936a22d205bab5ba4c",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Cross-validated against global GeoNode sites.zip (v_idris=194): 100% identical vertices (delta=0.0°).",
+          "Official RSIS tabular area (45,000.00 ha) is historically rounded compared to geodesic polygon area (46,781.73 ha; +3.96%)."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "تطبیق متقابل با شیپ‌فایل جهانی sites.zip (شناسه داخلی v_idris=194): انطباق صددرصدی تمام رئوس (اختلاف ۰٫۰ درجه).",
+          "مساحت ثبتی جدول RSIS (45,000.00 هکتار) نسبت به مساحت ژئودتیک پلیگون رسمی (46,781.73 هکتار؛ +3.96٪) دارای گردشدگی تاریخی ثبت است."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR51_MAP_1",
+          "site_code": "IR51",
+          "ramsar_site_no": 51,
+          "title_en": "Deltas of Rud-e-Shur, Rud-e-Shirin and Rud-e-Minab — Official Registration Map (IR51map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دلتای رود شور، رود شیرین و رود میناب (IR51map)",
+          "public_url": "/maps/official/IR51/IR51map.pdf",
+          "web_preview_url": "/maps/official/IR51/IR51map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 212028,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "a364ba2c789068e9beb96b90fef7dac715a6481e37773eaf4eaae58e8a2510f6",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Deltas of Rud-e-Shur, Rud-e-Shirin and Rud-e-Minab/IR51map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR52",
+      "ramsar_site_no": 52,
+      "name_en": "Deltas of Rud-e-Gaz and Rud-e-Hara",
+      "name_fa": "دلتای رود گز و رود حرا",
+      "province_en": "Hormuzgan",
+      "province_fa": "هرمزگان",
+      "official_area_ha": 15000.0,
+      "official_point": {
+        "longitude": 57.333333,
+        "latitude": 26.666667,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR52_MAP_1",
+          "site_code": "IR52",
+          "ramsar_site_no": 52,
+          "title_en": "Deltas of Rud-e-Gaz and Rud-e-Hara — Official Registration Map (IR52map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دلتای رود گز و رود حرا (IR52map)",
+          "public_url": "/maps/official/IR52/IR52map.pdf",
+          "web_preview_url": "/maps/official/IR52/IR52map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 190099,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "f74199a2c247d6c4120f5876e6067a5f174687100626d1478e6bcbc94132b21d",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Deltas of Rud-e-Gaz and Rud-e-Hara/IR52map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR53",
+      "ramsar_site_no": 53,
+      "name_en": "Gavkhouni Lake and marshes of the lower Zaindeh Rud",
+      "name_fa": "دریاچه و تالاب گاوخونی و مرداب‌های پایین‌دست زاینده‌رود",
+      "province_en": "Isfahan",
+      "province_fa": "اصفهان",
+      "official_area_ha": 43000.0,
+      "official_point": {
+        "longitude": 52.783333,
+        "latitude": 32.333333,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 2,
+      "static_maps": [
+        {
+          "map_id": "IR53_MAP_1",
+          "site_code": "IR53",
+          "ramsar_site_no": 53,
+          "title_en": "Gavkhouni Lake and marshes of the lower Zaindeh Rud — Official Historical Registration Map (Lossless PNG + Original BMP)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دریاچه و تالاب گاوخونی و مرداب‌های پایین‌دست زاینده‌رود (نسخه وب PNG بدون اتلاف + اصل BMP)",
+          "public_url": "/maps/official/IR53/IR53_gavkhouni_official_map.bmp",
+          "web_preview_url": "/maps/official/IR53/IR53_gavkhouni_official_map.png",
+          "web_preview_mime_type": "image/png",
+          "web_preview_byte_size": 1447868,
+          "web_preview_sha256": "0478712c03fd37191516ea4b9a57eb77d86549876ee7a958ce2d9dfa644323ce",
+          "detected_format": "BMP",
+          "mime_type": "image/bmp",
+          "byte_size": 6769734,
+          "width_px": 1786,
+          "height_px": 1263,
+          "page_count": 1,
+          "sha256": "7ce167d7dcbebfa92f1d30136d6db904a8c0b321a87977b86c52ce9971a0233d",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Gavkhouni Lake and marshes of the lower Zaindeh Rud/2adda43c-cf91-4057-9994-affbf5c0f763",
+          "normalization_note": "Extensionless binary file verified via 'BM' magic header (24-bit 1786x1263 BMP); archived verbatim as .bmp and losslessly encoded to .png for universal browser/Android rendering."
+        },
+        {
+          "map_id": "IR53_MAP_2",
+          "site_code": "IR53",
+          "ramsar_site_no": 53,
+          "title_en": "Gavkhouni Lake and marshes of the lower Zaindeh Rud — Official Registration Map (IR53map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دریاچه و تالاب گاوخونی و مرداب‌های پایین‌دست زاینده‌رود (IR53map)",
+          "public_url": "/maps/official/IR53/IR53map.pdf",
+          "web_preview_url": "/maps/official/IR53/IR53map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 499613,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 2,
+          "sha256": "a6fa8c84ac6a3b440424b933c89dcc74d285578a8dead84624beb4a849850b88",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/IR53map.pdf",
+          "normalization_note": "Root-level IR53map.pdf linked to IR53 (Gavkhouni Lake)"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR1006",
+      "ramsar_site_no": 1006,
+      "name_en": "Govater Bay and Hur-e-Bahu",
+      "name_fa": "خلیج گواتر و هور باهو",
+      "province_en": "Sistan,Baluchestan",
+      "province_fa": "سیستان و بلوچستان",
+      "official_area_ha": 75000.0,
+      "official_point": {
+        "longitude": 61.5,
+        "latitude": 25.166667,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR1006_MAP_1",
+          "site_code": "IR1006",
+          "ramsar_site_no": 1006,
+          "title_en": "Govater Bay and Hur-e-Bahu — Official Registration Map (IR1006map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — خلیج گواتر و هور باهو (IR1006map)",
+          "public_url": "/maps/official/IR1006/IR1006map.pdf",
+          "web_preview_url": "/maps/official/IR1006/IR1006map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 228503,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "839426afad500725e5c6f506341cc16ba0c2d4ffcb945d26a9103b6f18a2e9e6",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Govater Bay and Hur-e-Bahu/IR1006map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR1015",
+      "ramsar_site_no": 1015,
+      "name_en": "Sheedvar Island",
+      "name_fa": "جزیره شیدور",
+      "province_en": "Central Persian Gulf",
+      "province_fa": "هرمزگان",
+      "official_area_ha": 870.0,
+      "official_point": {
+        "longitude": 53.4,
+        "latitude": 26.8,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR1015_MAP_1",
+          "site_code": "IR1015",
+          "ramsar_site_no": 1015,
+          "title_en": "Sheedvar Island — Official Registration Map (IR1015map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — جزیره شیدور (IR1015map)",
+          "public_url": "/maps/official/IR1015/IR1015map.pdf",
+          "web_preview_url": "/maps/official/IR1015/IR1015map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 355360,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "d3e7481e38238fc05865d186967461afaf8ca839e2f6cf44d22c2924cfeaddd1",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Sheedvar Island/IR1015map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR1109",
+      "ramsar_site_no": 1109,
+      "name_en": "Gomishan Lagoon",
+      "name_fa": "تالاب گمیشان",
+      "province_en": "Golestan Province",
+      "province_fa": "گلستان",
+      "official_area_ha": 17700.0,
+      "official_point": {
+        "longitude": 53.983491,
+        "latitude": 37.195808,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 199,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 22,
+        "computed_geodesic_area_ha": 18039.19,
+        "area_delta_pct": 1.92,
+        "bbox": [
+          53.91054,
+          36.980677,
+          54.049877,
+          37.336596
+        ],
+        "representative_point": [
+          53.99875,
+          37.164701
+        ],
+        "cross_validated_in_sites_zip": true,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Gomishan Lagoon/features_param_idrvis.zip",
+        "shp_sha256": "8eae6f47486fc03a6cd61e434f14263e94d9b93362c7029da0b71fbe744cc1ba",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Cross-validated against global GeoNode sites.zip (v_idris=199): 100% identical vertices (delta=0.0°)."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "تطبیق متقابل با شیپ‌فایل جهانی sites.zip (شناسه داخلی v_idris=199): انطباق صددرصدی تمام رئوس (اختلاف ۰٫۰ درجه)."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 3,
+      "static_maps": [
+        {
+          "map_id": "IR1109_MAP_1",
+          "site_code": "IR1109",
+          "ramsar_site_no": 1109,
+          "title_en": "Gomishan Lagoon — Official Registration Map (2IR021_MAP2)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب گمیشان (2IR021_MAP2)",
+          "public_url": "/maps/official/IR1109/IR1109_2IR021_MAP2.pdf",
+          "web_preview_url": "/maps/official/IR1109/IR1109_2IR021_MAP2.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 82356,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "00ebb08398f295fc5a579a7ba0a4eff67f546258c3a77956d33f357610b075c9",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Gomishan Lagoon/IR1109map.zip::2IR021_MAP2.pdf",
+          "normalization_note": "Extracted PDF map from nested archive IR1109map.zip (not a shapefile)"
+        },
+        {
+          "map_id": "IR1109_MAP_2",
+          "site_code": "IR1109",
+          "ramsar_site_no": 1109,
+          "title_en": "Gomishan Lagoon — Official Registration Map (2IR021_MAP3)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب گمیشان (2IR021_MAP3)",
+          "public_url": "/maps/official/IR1109/IR1109_2IR021_MAP3.pdf",
+          "web_preview_url": "/maps/official/IR1109/IR1109_2IR021_MAP3.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 39120,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "48d491198561c63923448f6700dcf8fbf92abf8107b23ab69b193de2a7ee28a3",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Gomishan Lagoon/IR1109map.zip::2IR021_MAP3.pdf",
+          "normalization_note": "Extracted PDF map from nested archive IR1109map.zip (not a shapefile)"
+        },
+        {
+          "map_id": "IR1109_MAP_3",
+          "site_code": "IR1109",
+          "ramsar_site_no": 1109,
+          "title_en": "Gomishan Lagoon — Official Registration Map (IR1109map1)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب گمیشان (IR1109map1)",
+          "public_url": "/maps/official/IR1109/IR1109map1.pdf",
+          "web_preview_url": "/maps/official/IR1109/IR1109map1.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 102474,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "b462e851ac8c0c77ad1b17455e70f78186fcd99a90154fb4eedea915026293e5",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Gomishan Lagoon/IR1109map1.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR1308",
+      "ramsar_site_no": 1308,
+      "name_en": "Fereydoon Kenar, Ezbaran & Sorkh Ruds Ab-Bandans",
+      "name_fa": "آب‌بندان‌های فریدون‌کنار، ازباران و سرخرود",
+      "province_en": "Mazandaran",
+      "province_fa": "مازندران",
+      "official_area_ha": 5427.0,
+      "official_point": {
+        "longitude": 52.530905,
+        "latitude": 36.668283,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 200,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 65,
+        "computed_geodesic_area_ha": 5427.27,
+        "area_delta_pct": 0.0,
+        "bbox": [
+          52.436031,
+          36.635837,
+          52.606795,
+          36.694458
+        ],
+        "representative_point": [
+          52.519641,
+          36.660137
+        ],
+        "cross_validated_in_sites_zip": true,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Fereydoon Kenar, Ezbaran & Sorkh Ruds Ab-Bandans/features_param_idrvis.zip",
+        "shp_sha256": "1e0bda81743d1ffaea8f1b6000e9a75aab79f73209f89c240b736bf9e633a0b4",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Cross-validated against global GeoNode sites.zip (v_idris=200): 100% identical vertices (delta=0.0°)."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "تطبیق متقابل با شیپ‌فایل جهانی sites.zip (شناسه داخلی v_idris=200): انطباق صددرصدی تمام رئوس (اختلاف ۰٫۰ درجه)."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR1308_MAP_1",
+          "site_code": "IR1308",
+          "ramsar_site_no": 1308,
+          "title_en": "Fereydoon Kenar, Ezbaran & Sorkh Ruds Ab-Bandans — Official Registration Map (IR1308map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — آب‌بندان‌های فریدون‌کنار، ازباران و سرخرود (IR1308map)",
+          "public_url": "/maps/official/IR1308/IR1308map.pdf",
+          "web_preview_url": "/maps/official/IR1308/IR1308map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 266373,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "57aa55e3c9069158719d26b19ce2520a54f5882770e412c4fd1003b84e0595a0",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Fereydoon Kenar, Ezbaran & Sorkh Ruds Ab-Bandans/IR1308map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR1939",
+      "ramsar_site_no": 1939,
+      "name_en": "Choghakhor Wetland",
+      "name_fa": "تالاب چغاخور",
+      "province_en": "",
+      "province_fa": "چهارمحال و بختیاری",
+      "official_area_ha": 1687.0,
+      "official_point": {
+        "longitude": 50.9,
+        "latitude": 31.916667,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR1939_MAP_1",
+          "site_code": "IR1939",
+          "ramsar_site_no": 1939,
+          "title_en": "Choghakhor Wetland — Official Registration Map (IR1939map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب چغاخور (IR1939map)",
+          "public_url": "/maps/official/IR1939/IR1939map.pdf",
+          "web_preview_url": "/maps/official/IR1939/IR1939map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 298562,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "b4d6efad10439e9e25bd69a0954d5c9f83280815ba0af3c775bff64049aea6ca",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Choghakhor Wetland/IR1939map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است."
+      ]
+    },
+    {
+      "site_code": "IR1940",
+      "ramsar_site_no": 1940,
+      "name_en": "Kanibarazan Wetland",
+      "name_fa": "تالاب کانی‌برازان",
+      "province_en": "",
+      "province_fa": "آذربایجان غربی",
+      "official_area_ha": 927.0,
+      "official_point": {
+        "longitude": 45.768822,
+        "latitude": 36.999191,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 1928,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 385,
+        "computed_geodesic_area_ha": 927.32,
+        "area_delta_pct": 0.03,
+        "bbox": [
+          45.74748,
+          36.981351,
+          45.80612,
+          37.021891
+        ],
+        "representative_point": [
+          45.769518,
+          36.994421
+        ],
+        "cross_validated_in_sites_zip": true,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Kanibarazan Wetland/features_param_idrvis (1).zip",
+        "shp_sha256": "fd19bce273c1be11dc2948bf7503b5fb457664785883331fb509e2436941e2e3",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Cross-validated against global GeoNode sites.zip (v_idris=1928): 100% identical vertices (delta=0.0°)."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "تطبیق متقابل با شیپ‌فایل جهانی sites.zip (شناسه داخلی v_idris=1928): انطباق صددرصدی تمام رئوس (اختلاف ۰٫۰ درجه)."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR1940_MAP_1",
+          "site_code": "IR1940",
+          "ramsar_site_no": 1940,
+          "title_en": "Kanibarazan Wetland — Official Registration Map (IR1940map)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب کانی‌برازان (IR1940map)",
+          "public_url": "/maps/official/IR1940/IR1940map.pdf",
+          "web_preview_url": "/maps/official/IR1940/IR1940map.pdf",
+          "detected_format": "PDF",
+          "mime_type": "application/pdf",
+          "byte_size": 411043,
+          "width_px": null,
+          "height_px": null,
+          "page_count": 1,
+          "sha256": "565342b61f4ad8956c6548e0187c4320def8dfc9cb8a8bb7de4480696bcc6ad4",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Kanibarazan Wetland/IR1940map.pdf",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR2369",
+      "ramsar_site_no": 2369,
+      "name_en": "Zarivar",
+      "name_fa": "تالاب (دریاچه) زریوار",
+      "province_en": "Kurdistan Province",
+      "province_fa": "کردستان",
+      "official_area_ha": 2185.58,
+      "official_point": {
+        "longitude": 46.125553,
+        "latitude": 35.542121,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 25563784,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 111,
+        "computed_geodesic_area_ha": 2134.95,
+        "area_delta_pct": -2.32,
+        "bbox": [
+          46.103304,
+          35.509904,
+          46.1551,
+          35.586036
+        ],
+        "representative_point": [
+          46.125618,
+          35.543192
+        ],
+        "cross_validated_in_sites_zip": false,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Zarivar/features_param_idrvis.zip",
+        "shp_sha256": "33d21271c7b2782f46d92ddca7a35d9740874e2d69e826f18e5664697dc064d2",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Updated RSIS boundary edition (v_idris=25563784, published 2019-01-31) newer than legacy sites.zip snapshot.",
+          "Official RSIS tabular area (2,185.58 ha) is historically rounded compared to geodesic polygon area (2,134.95 ha; -2.32%)."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "نسخه به‌روز مرز رسمی RSIS (v_idris=25563784، انتشار 2019-01-31) جدیدتر از اسنپ‌شات قدیمی sites.zip.",
+          "مساحت ثبتی جدول RSIS (2,185.58 هکتار) نسبت به مساحت ژئودتیک پلیگون رسمی (2,134.95 هکتار؛ -2.32٪) دارای گردشدگی تاریخی ثبت است."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR2369_MAP_1",
+          "site_code": "IR2369",
+          "ramsar_site_no": 2369,
+          "title_en": "Zarivar — Official Registration Map (IR2369_map180520_1)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب (دریاچه) زریوار (IR2369_map180520_1)",
+          "public_url": "/maps/official/IR2369/IR2369_map180520_1.png",
+          "web_preview_url": "/maps/official/IR2369/IR2369_map180520_1.png",
+          "detected_format": "PNG",
+          "mime_type": "image/png",
+          "byte_size": 793073,
+          "width_px": 850,
+          "height_px": 602,
+          "page_count": 1,
+          "sha256": "fefb9dff94520230f2120906108d502101f4747d80bab5eb337b1dbc68ca2fa7",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Zarivar/IR2369_map180520_1.png",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR2539",
+      "ramsar_site_no": 2539,
+      "name_en": "Barm Alvan",
+      "name_fa": "تالاب برم الوان",
+      "province_en": "Yasouj",
+      "province_fa": "کهگیلویه و بویراحمد",
+      "official_area_ha": 20.0,
+      "official_point": {
+        "longitude": 50.241123,
+        "latitude": 31.010192,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": false,
+      "spatial_representation_mode": "official_rsis_point_only",
+      "polygon_metadata": null,
+      "has_static_map": false,
+      "static_map_count": 0,
+      "static_maps": [],
+      "data_gap_notes_en": [
+        "Official vector boundary (.shp) not available in archives; synthetic polygon strictly prohibited.",
+        "No standalone static map file (PDF/JPG/PNG/BMP) in maps archive; documented via RSIS tabular/RIS dossier."
+      ],
+      "data_gap_notes_fa": [
+        "شیپ‌فایل برداری رسمی در آرشیوها موجود نیست؛ ترسیم پلیگون فرضی یا دستی مطلقاً ممنوع است.",
+        "فایل نقشه ثابت مستقل در آرشیو نقشه‌ها موجود نیست؛ مستندسازی از طریق جدول مرجع RSIS و پرونده RIS انجام شده است."
+      ]
+    },
+    {
+      "site_code": "IR2558",
+      "ramsar_site_no": 2558,
+      "name_en": "Gandoman",
+      "name_fa": "تالاب گندمان",
+      "province_en": "Chaharmahal and Bakhtiari province",
+      "province_fa": "چهارمحال و بختیاری",
+      "official_area_ha": 1070.0,
+      "official_point": {
+        "longitude": 51.099501,
+        "latitude": 31.837169,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 47382230,
+        "geometry_type": "Polygon",
+        "polygon_count": 1,
+        "exterior_ring_count": 1,
+        "hole_ring_count": 0,
+        "vertex_count": 631,
+        "computed_geodesic_area_ha": 1095.49,
+        "area_delta_pct": 2.38,
+        "bbox": [
+          51.076142,
+          31.813378,
+          51.132081,
+          31.862885
+        ],
+        "representative_point": [
+          51.099245,
+          31.844559
+        ],
+        "cross_validated_in_sites_zip": false,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Gandoman/features_param_idrvis.zip",
+        "shp_sha256": "0ac0b4b31adef93e5f49ef55922a703e17e873ef766c039e86964bfcf08b4296",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Updated RSIS boundary edition (v_idris=47382230, published 2025-02-02) newer than legacy sites.zip snapshot.",
+          "Official RSIS tabular area (1,070.00 ha) is historically rounded compared to geodesic polygon area (1,095.49 ha; +2.38%)."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "نسخه به‌روز مرز رسمی RSIS (v_idris=47382230، انتشار 2025-02-02) جدیدتر از اسنپ‌شات قدیمی sites.zip.",
+          "مساحت ثبتی جدول RSIS (1,070.00 هکتار) نسبت به مساحت ژئودتیک پلیگون رسمی (1,095.49 هکتار؛ +2.38٪) دارای گردشدگی تاریخی ثبت است."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR2558_MAP_1",
+          "site_code": "IR2558",
+          "ramsar_site_no": 2558,
+          "title_en": "Gandoman — Official Registration Map (IR2558_map240827)",
+          "title_fa": "نقشه رسمی ثبت رامسر — تالاب گندمان (IR2558_map240827)",
+          "public_url": "/maps/official/IR2558/IR2558_map240827.jpg",
+          "web_preview_url": "/maps/official/IR2558/IR2558_map240827.jpg",
+          "detected_format": "JPG",
+          "mime_type": "image/jpeg",
+          "byte_size": 2861011,
+          "width_px": 3520,
+          "height_px": 2720,
+          "page_count": 1,
+          "sha256": "efbfc12e5dd4ed8c4efb25dacb95030814744fba3382ca87c40d902f3638b2e2",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Gandoman/IR2558_map240827.jpg",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    },
+    {
+      "site_code": "IR2601",
+      "ramsar_site_no": 2601,
+      "name_en": "Gahar Lake",
+      "name_fa": "دریاچه گهر",
+      "province_en": "It is located in Oshtorankuh Protected area, a unique region.",
+      "province_fa": "لرستان",
+      "official_area_ha": 80.0,
+      "official_point": {
+        "longitude": 49.281028,
+        "latitude": 33.305433,
+        "crs": "EPSG:4326",
+        "source_entry": "wetlands/ramsar-sites-tabular-20261113-202530-0e6699dfc127e75f2ada3f7975ffbb6f.xlsx"
+      },
+      "has_official_polygon": true,
+      "spatial_representation_mode": "official_vector_polygon_plus_point",
+      "polygon_metadata": {
+        "v_idris_internal": 47474649,
+        "geometry_type": "MultiPolygon",
+        "polygon_count": 2,
+        "exterior_ring_count": 2,
+        "hole_ring_count": 0,
+        "vertex_count": 658,
+        "computed_geodesic_area_ha": 80.29,
+        "area_delta_pct": 0.36,
+        "bbox": [
+          49.273742,
+          33.302069,
+          49.294439,
+          33.31175
+        ],
+        "representative_point": [
+          49.283032,
+          33.305814
+        ],
+        "cross_validated_in_sites_zip": false,
+        "source_archive": "محدوده و نقشه ها.zip",
+        "source_entry": "محدوده و نقشه ها/Gahar Lake/features_param_idrvis.zip",
+        "shp_sha256": "4197c4ad5d016d28ba6de9eb3d7ec9d94e97bfbdbaebb9b4f9f162e77e983b21",
+        "quality_notes_en": [
+          "Official RSIS vector boundary validated in WGS 84 (EPSG:4326) and normalized to RFC 7946 right-hand winding.",
+          "Updated RSIS boundary edition (v_idris=47474649, published 2026-09-28) newer than legacy sites.zip snapshot.",
+          "Official shapefile contains 2 polygon records; secondary record is a 0.1904 m² digitization sliver preserved verbatim for strict provenance."
+        ],
+        "quality_notes_fa": [
+          "مرز برداری رسمی RSIS در سیستم مختصات WGS 84 (EPSG:4326) اعتبارسنجی و طبق قاعده دست راست RFC 7946 استانداردسازی شد.",
+          "نسخه به‌روز مرز رسمی RSIS (v_idris=47474649، انتشار 2026-09-28) جدیدتر از اسنپ‌شات قدیمی sites.zip.",
+          "شیپ‌فایل رسمی دارای 2 رکورد پلیگون است؛ رکورد دوم یک پلیگون ریز رقومی‌سازی به مساحت 0.1904 مترمربع است که برای حفظ اصالت داده عیناً نگهداری شد."
+        ]
+      },
+      "has_static_map": true,
+      "static_map_count": 1,
+      "static_maps": [
+        {
+          "map_id": "IR2601_MAP_1",
+          "site_code": "IR2601",
+          "ramsar_site_no": 2601,
+          "title_en": "Gahar Lake — Official Registration Map (IR2601_map260714)",
+          "title_fa": "نقشه رسمی ثبت رامسر — دریاچه گهر (IR2601_map260714)",
+          "public_url": "/maps/official/IR2601/IR2601_map260714.jpg",
+          "web_preview_url": "/maps/official/IR2601/IR2601_map260714.jpg",
+          "detected_format": "JPG",
+          "mime_type": "image/jpeg",
+          "byte_size": 405565,
+          "width_px": 1056,
+          "height_px": 816,
+          "page_count": 1,
+          "sha256": "d17f2be20678019a10909a0904571b8fd043a32e8836e6917b6ec3f4bee6d9bf",
+          "source_archive": "محدوده و نقشه ها.zip",
+          "source_entry": "محدوده و نقشه ها/Gahar Lake/IR2601_map260714.jpg",
+          "normalization_note": "Official static registration map verified via binary magic header"
+        }
+      ],
+      "data_gap_notes_en": [],
+      "data_gap_notes_fa": []
+    }
+  ],
+  "neighboring_context_sites": [
+    {
+      "feature_id": "NEIGHBOR_VIDRIS_1976",
+      "v_idris": 1976,
+      "official_name_en": "Khor Virap Marsh",
+      "name_fa": "تالاب خور ویراپ",
+      "country_en": "Armenia",
+      "country_fa": "ارمنستان",
+      "country_iso3": "ARM",
+      "is_iran_national_site": false,
+      "layer_role": "regional_neighbor_context_only",
+      "basin_context_en": "Aras (Araxes) River floodplain wetland near NW Iran border",
+      "basin_context_fa": "تالاب دشت سیلابی رود ارس در نزدیکی مرز شمال‌غرب ایران",
+      "computed_geodesic_area_ha": 49.95,
+      "polygon_count": 1,
+      "vertex_count": 13,
+      "representative_point": [
+        44.573338,
+        39.88628
+      ],
+      "provenance": {
+        "source_archive": "sites.zip",
+        "source_layer": "geonode:sites (sites.shp)",
+        "source_crs": "EPSG:4326 (WGS 84)",
+        "source_sha256": "46ecac69b3e73b1ddf9ce6e7f2ad8415fe196203b5a267f913671cc29ea4a258",
+        "join_method": "geographic_bbox_filter_strictly_excluded_from_iran_28"
+      }
+    },
+    {
+      "feature_id": "NEIGHBOR_VIDRIS_306",
+      "v_idris": 306,
+      "official_name_en": "Lake Arpi",
+      "name_fa": "دریاچه آرپی",
+      "country_en": "Armenia",
+      "country_fa": "ارمنستان",
+      "country_iso3": "ARM",
+      "is_iran_national_site": false,
+      "layer_role": "regional_neighbor_context_only",
+      "basin_context_en": "Alpine wetland & reservoir in NW Armenia (Akhuryan/Aras sub-basin)",
+      "basin_context_fa": "تالاب کوهستانی در شمال‌غرب ارمنستان (زیرحوضه آخوریان/ارس)",
+      "computed_geodesic_area_ha": 3206.03,
+      "polygon_count": 5,
+      "vertex_count": 1116,
+      "representative_point": [
+        43.644789,
+        41.066095
+      ],
+      "provenance": {
+        "source_archive": "sites.zip",
+        "source_layer": "geonode:sites (sites.shp)",
+        "source_crs": "EPSG:4326 (WGS 84)",
+        "source_sha256": "46ecac69b3e73b1ddf9ce6e7f2ad8415fe196203b5a267f913671cc29ea4a258",
+        "join_method": "geographic_bbox_filter_strictly_excluded_from_iran_28"
+      }
+    },
+    {
+      "feature_id": "NEIGHBOR_VIDRIS_305",
+      "v_idris": 305,
+      "official_name_en": "Lake Sevan",
+      "name_fa": "دریاچه سوان",
+      "country_en": "Armenia",
+      "country_fa": "ارمنستان",
+      "country_iso3": "ARM",
+      "is_iran_national_site": false,
+      "layer_role": "regional_neighbor_context_only",
+      "basin_context_en": "High-altitude freshwater lake in the Aras/Kura drainage system, Armenia",
+      "basin_context_fa": "دریاچه آب شیرین کوهستانی در حوضه آبریز ارس/کورا، ارمنستان",
+      "computed_geodesic_area_ha": 473592.14,
+      "polygon_count": 1,
+      "vertex_count": 2970,
+      "representative_point": [
+        45.5263,
+        40.240498
+      ],
+      "provenance": {
+        "source_archive": "sites.zip",
+        "source_layer": "geonode:sites (sites.shp)",
+        "source_crs": "EPSG:4326 (WGS 84)",
+        "source_sha256": "46ecac69b3e73b1ddf9ce6e7f2ad8415fe196203b5a267f913671cc29ea4a258",
+        "join_method": "geographic_bbox_filter_strictly_excluded_from_iran_28"
+      }
+    },
+    {
+      "feature_id": "NEIGHBOR_VIDRIS_40672365",
+      "v_idris": 40672365,
+      "official_name_en": "Central Marshes",
+      "name_fa": "تالاب‌های مرکزی میان‌رودان (الاهوار المرکزیه)",
+      "country_en": "Iraq",
+      "country_fa": "عراق",
+      "country_iso3": "IRQ",
+      "is_iran_national_site": false,
+      "layer_role": "regional_neighbor_context_only",
+      "basin_context_en": "Mesopotamian Marshes (west of Hawizeh/Hoor Al-Azim transboundary complex)",
+      "basin_context_fa": "تالاب‌های میان‌رودان (غرب مجموعه فرامرزی هورالعظیم/الهویزه)",
+      "computed_geodesic_area_ha": 220658.53,
+      "polygon_count": 2,
+      "vertex_count": 467,
+      "representative_point": [
+        46.781057,
+        31.126972
+      ],
+      "provenance": {
+        "source_archive": "sites.zip",
+        "source_layer": "geonode:sites (sites.shp)",
+        "source_crs": "EPSG:4326 (WGS 84)",
+        "source_sha256": "46ecac69b3e73b1ddf9ce6e7f2ad8415fe196203b5a267f913671cc29ea4a258",
+        "join_method": "geographic_bbox_filter_strictly_excluded_from_iran_28"
+      }
+    },
+    {
+      "feature_id": "NEIGHBOR_VIDRIS_33255141",
+      "v_idris": 33255141,
+      "official_name_en": "Hammar Marsh",
+      "name_fa": "تالاب هورالحمار",
+      "country_en": "Iraq",
+      "country_fa": "عراق",
+      "country_iso3": "IRQ",
+      "is_iran_national_site": false,
+      "layer_role": "regional_neighbor_context_only",
+      "basin_context_en": "Mesopotamian Marshes (Tigris–Euphrates basin, adjacent to SW Iran)",
+      "basin_context_fa": "تالاب‌های میان‌رودان (حوضه دجله و فرات، هم‌جوار جنوب‌غرب ایران)",
+      "computed_geodesic_area_ha": 178974.85,
+      "polygon_count": 1,
+      "vertex_count": 336,
+      "representative_point": [
+        47.030943,
+        30.792424
+      ],
+      "provenance": {
+        "source_archive": "sites.zip",
+        "source_layer": "geonode:sites (sites.shp)",
+        "source_crs": "EPSG:4326 (WGS 84)",
+        "source_sha256": "46ecac69b3e73b1ddf9ce6e7f2ad8415fe196203b5a267f913671cc29ea4a258",
+        "join_method": "geographic_bbox_filter_strictly_excluded_from_iran_28"
+      }
+    },
+    {
+      "feature_id": "NEIGHBOR_VIDRIS_40683867",
+      "v_idris": 40683867,
+      "official_name_en": "Sawa Lake",
+      "name_fa": "دریاچه ساوه (بحیره ساوه)",
+      "country_en": "Iraq",
+      "country_fa": "عراق",
+      "country_iso3": "IRQ",
+      "is_iran_national_site": false,
+      "layer_role": "regional_neighbor_context_only",
+      "basin_context_en": "Endorheic karstic lake in Muthanna Governorate, Iraq",
+      "basin_context_fa": "دریاچه کارستی بسته در استان مثنی عراق",
+      "computed_geodesic_area_ha": 501.66,
+      "polygon_count": 1,
+      "vertex_count": 297,
+      "representative_point": [
+        45.010758,
+        31.311435
+      ],
+      "provenance": {
+        "source_archive": "sites.zip",
+        "source_layer": "geonode:sites (sites.shp)",
+        "source_crs": "EPSG:4326 (WGS 84)",
+        "source_sha256": "46ecac69b3e73b1ddf9ce6e7f2ad8415fe196203b5a267f913671cc29ea4a258",
+        "join_method": "geographic_bbox_filter_strictly_excluded_from_iran_28"
+      }
+    },
+    {
+      "feature_id": "NEIGHBOR_VIDRIS_39602949",
+      "v_idris": 39602949,
+      "official_name_en": "Qurm Nature Reserve",
+      "name_fa": "ذخیره‌گاه طبیعی قُرم (جنگل‌های حرای مسقط)",
+      "country_en": "Oman",
+      "country_fa": "عمان",
+      "country_iso3": "OMN",
+      "is_iran_national_site": false,
+      "layer_role": "regional_neighbor_context_only",
+      "basin_context_en": "Coastal mangrove ecosystem along the Gulf of Oman coast",
+      "basin_context_fa": "اکوسیستم جنگل‌های حرای ساحلی در کرانه دریای عمان",
+      "computed_geodesic_area_ha": 103.4,
+      "polygon_count": 1,
+      "vertex_count": 165,
+      "representative_point": [
+        58.480241,
+        23.620838
+      ],
+      "provenance": {
+        "source_archive": "sites.zip",
+        "source_layer": "geonode:sites (sites.shp)",
+        "source_crs": "EPSG:4326 (WGS 84)",
+        "source_sha256": "46ecac69b3e73b1ddf9ce6e7f2ad8415fe196203b5a267f913671cc29ea4a258",
+        "join_method": "geographic_bbox_filter_strictly_excluded_from_iran_28"
+      }
+    },
+    {
+      "feature_id": "NEIGHBOR_VIDRIS_2134",
+      "v_idris": 2134,
+      "official_name_en": "Nemrut Caldera",
+      "name_fa": "کالدرای نمرود",
+      "country_en": "Türkiye",
+      "country_fa": "ترکیه",
+      "country_iso3": "TUR",
+      "is_iran_national_site": false,
+      "layer_role": "regional_neighbor_context_only",
+      "basin_context_en": "Volcanic caldera lakes west of Lake Van, Eastern Anatolia, Türkiye",
+      "basin_context_fa": "دریاچه‌های دهانه آتشفشانی غرب دریاچه وان در شرق آناتولی، ترکیه",
+      "computed_geodesic_area_ha": 4798.15,
+      "polygon_count": 1,
+      "vertex_count": 142,
+      "representative_point": [
+        42.244541,
+        38.621749
+      ],
+      "provenance": {
+        "source_archive": "sites.zip",
+        "source_layer": "geonode:sites (sites.shp)",
+        "source_crs": "EPSG:4326 (WGS 84)",
+        "source_sha256": "46ecac69b3e73b1ddf9ce6e7f2ad8415fe196203b5a267f913671cc29ea4a258",
+        "join_method": "geographic_bbox_filter_strictly_excluded_from_iran_28"
+      }
+    }
+  ]
+}

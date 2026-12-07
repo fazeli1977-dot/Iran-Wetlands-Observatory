@@ -1,0 +1,144 @@
+{
+  "summary": {
+    "totalIranRamsarSites": 28,
+    "officialTabularAreaSumHa": 1494451.18,
+    "vectorPolygonSiteCount": 12,
+    "pointOnlyNoVectorSiteCount": 16,
+    "sitesWithStandaloneStaticMapCount": 24,
+    "sitesWithoutStandaloneStaticMap": [
+      "IR38",
+      "IR39",
+      "IR42",
+      "IR2539"
+    ],
+    "originalStaticMapFileCount": 27,
+    "losslessWebDerivativeCount": 1,
+    "neighboringContextSiteCount": 8,
+    "totalFullPolygonVertices": 10846,
+    "totalWebPolygonVertices": 3298,
+    "webVertexReductionPct": 69.59,
+    "blockedVIdrisCollisionTraps": [
+      {
+        "iranSiteId": "IR1006",
+        "iranRamsarNo": 1006,
+        "foreignWetlandName": "Oosterschelde (Netherlands)",
+        "foreignRecordCountInSitesZip": 117
+      },
+      {
+        "iranSiteId": "IR1015",
+        "iranRamsarNo": 1015,
+        "foreignWetlandName": "Westerschelde & Saeftinghe (Netherlands)",
+        "foreignRecordCountInSitesZip": 1
+      },
+      {
+        "iranSiteId": "IR1109",
+        "iranRamsarNo": 1109,
+        "foreignWetlandName": "Sjaunja (Sweden)",
+        "foreignRecordCountInSitesZip": 1
+      }
+    ],
+    "generatedAt": "2026-12-05"
+  },
+  "layers": [
+    {
+      "layerId": "iran_ramsar_polygons_12",
+      "fileName": "iran_ramsar_polygons_12.geojson",
+      "publicUrl": "/data/gis/iran_ramsar_polygons_12.geojson",
+      "titleEn": "Iran Official Ramsar Vector Boundaries — Full Archival Precision (12 Sites)",
+      "titleFa": "مرزهای برداری رسمی سایت‌های رامسر ایران — دقت کامل آرشیوی (۱۲ تالاب)",
+      "featureCount": 12,
+      "sizeBytes": 266456,
+      "sha256": "48a5238a0238a89e619cd4722570e3d4aafd190a57eecb1f11d50e7ffc72510f",
+      "crs": "EPSG:4326",
+      "rfc7946Compliant": true,
+      "bbox": [
+        45.74748,
+        26.873654,
+        61.374178,
+        37.536396
+      ],
+      "isContextOnly": false,
+      "sourceProvenance": "محدوده و نقشه ها.zip (features_param_idrvis.zip) + sites.zip cross-verified"
+    },
+    {
+      "layerId": "iran_ramsar_polygons_12_web",
+      "fileName": "iran_ramsar_polygons_12_web.geojson",
+      "publicUrl": "/data/gis/iran_ramsar_polygons_12_web.geojson",
+      "titleEn": "Iran Official Ramsar Vector Boundaries — WebGIS & Mobile Optimized (12 Sites)",
+      "titleFa": "مرزهای برداری رسمی تالاب‌های رامسر ایران — بهینه‌سازی‌شده برای WebGIS و موبایل (۱۲ تالاب)",
+      "featureCount": 12,
+      "sizeBytes": 104008,
+      "sha256": "9da89a8ca84eaaa464bf4b6a59b8eefbb24b056fe467d77bdf4e02f32ca8d3a1",
+      "crs": "EPSG:4326",
+      "rfc7946Compliant": true,
+      "bbox": [
+        45.74748,
+        26.873654,
+        61.374178,
+        37.536396
+      ],
+      "isContextOnly": false,
+      "sourceProvenance": "Ramer-Douglas-Peucker (eps=0.00010 deg, <0.07% geodesic drift) from iran_ramsar_polygons_12.geojson"
+    },
+    {
+      "layerId": "iran_ramsar_points_28",
+      "fileName": "iran_ramsar_points_28.geojson",
+      "publicUrl": "/data/gis/iran_ramsar_points_28.geojson",
+      "titleEn": "All 28 Official Ramsar Sites of Iran — RSIS Reference Coordinates",
+      "titleFa": "مختصات نقطه‌ای مرجع تمامی ۲۸ سایت رامسر ایران (سامانه رسمی RSIS)",
+      "featureCount": 28,
+      "sizeBytes": 50306,
+      "sha256": "f32c74247fc886691a98fc2813e9318fcae2820bd305920f5e49f8a206303a99",
+      "crs": "EPSG:4326",
+      "rfc7946Compliant": true,
+      "bbox": [
+        45.5,
+        25.166667,
+        61.75,
+        37.916667
+      ],
+      "isContextOnly": false,
+      "sourceProvenance": "wetlands.zip :: ramsar-sites-tabular-20261113.xlsx"
+    },
+    {
+      "layerId": "iran_ramsar_points_16_no_polygon",
+      "fileName": "iran_ramsar_points_16_no_polygon.geojson",
+      "publicUrl": "/data/gis/iran_ramsar_points_16_no_polygon.geojson",
+      "titleEn": "Iran Ramsar Sites Without Official Vector Polygon — Point Representation (16 Sites)",
+      "titleFa": "سایت‌های رامسر ایران فاقد پلیگون برداری رسمی — نمایش نقطه‌ای مستند (۱۶ تالاب)",
+      "featureCount": 16,
+      "sizeBytes": 30461,
+      "sha256": "d4724c2f195425c278262c38390051bcf9caa32d2da69c847fa213bc76f37990",
+      "crs": "EPSG:4326",
+      "rfc7946Compliant": true,
+      "bbox": [
+        45.5,
+        25.166667,
+        61.75,
+        37.916667
+      ],
+      "isContextOnly": false,
+      "sourceProvenance": "wetlands.zip :: ramsar-sites-tabular-20261113.xlsx (Zero-Mock Policy enforced)"
+    },
+    {
+      "layerId": "neighboring_transboundary_context_8",
+      "fileName": "neighboring_transboundary_context_8.geojson",
+      "publicUrl": "/data/gis/neighboring_transboundary_context_8.geojson",
+      "titleEn": "Neighboring Regional Ramsar Wetlands Context Layer (8 Foreign Sites)",
+      "titleFa": "لایه زمینه‌ای تالاب‌های رامسر کشورهای همسایه (۸ سایت برون‌مرزی — مجزا از سایت‌های ملی ایران)",
+      "featureCount": 8,
+      "sizeBytes": 131298,
+      "sha256": "e7a4c1b3b99736369f8ff25803723c44f5245bcc5f7bba454fc3413ecb83ceec",
+      "crs": "EPSG:4326",
+      "rfc7946Compliant": true,
+      "bbox": [
+        42.190561,
+        23.616347,
+        58.488528,
+        41.097163
+      ],
+      "isContextOnly": true,
+      "sourceProvenance": "sites.zip (GeoNode/GeoServer global shapefile filtered to regional context)"
+    }
+  ]
+}

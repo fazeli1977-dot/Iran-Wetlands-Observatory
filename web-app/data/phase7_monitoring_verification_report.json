@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "7.3.0",
+  "verifiedAtUtc": "2026-12-06T10:41:10Z",
+  "sitesVerifiedCount": 28,
+  "localSentinelPreviewsReferenced": 112,
+  "localSentinelPreviewsVerifiedOnDisk": 112,
+  "localSentinelPreviewTotalBytes": 7731143,
+  "missingPreviews": [],
+  "zeroBytePreviews": [],
+  "routerMonitoringRoutePresent": true,
+  "phase7ModulesCompleted": [
+    "src/types/phase7Monitoring.ts",
+    "src/data/phase7MonitoringStore.ts",
+    "src/pages/InteractiveAtlasPage.tsx",
+    "src/services/liveMonitoringService.ts",
+    "src/components/monitoring/TemporalSatelliteComparator.tsx",
+    "src/components/monitoring/HydroClimateCharts.tsx",
+    "src/pages/MonitoringComparisonPage.tsx"
+  ]
+}

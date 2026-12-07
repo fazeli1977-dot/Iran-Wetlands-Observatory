@@ -1,0 +1,20 @@
+{
+  "project": "Iran Wetlands Observatory (IWO)",
+  "version": "1.0.0",
+  "liveWebObservatoryUrl": "https://iran-wetlands-observatory.pages.dev",
+  "liveWorkersAiGatewayUrl": "https://iwo-ai-diagnostic-gateway.fazeli1977-cf.workers.dev",
+  "androidApk": {
+    "fileName": "Iran-Wetlands-Observatory-v1.0.0.apk",
+    "sizeBytes": 100800615,
+    "sizeMiB": 96.13,
+    "sha256": "15bbc6f914d630362044bb4a4cff5f99d83e3499112122b69b8886cad1ef5b20",
+    "includedDirectlyInGitTree": false,
+    "githubReleaseDownloadUrl": "https://github.com/fazeli1977-dot/Iran-Wetlands-Observatory/releases/download/v1.0.0/Iran-Wetlands-Observatory-v1.0.0.apk"
+  },
+  "creator": {
+    "name": "Alireza Fazeli Sani",
+    "email": "alirezafazeli@live.com",
+    "github": "https://github.com/fazeli1977-dot",
+    "linkedin": "https://www.linkedin.com/in/alireza-fazeli-sani-a7b41644/"
+  }
+}

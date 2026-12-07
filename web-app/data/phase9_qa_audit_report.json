@@ -1,0 +1,111 @@
+{
+  "phase": "Phase 9 — Step 1 Final QA, Offline Field Engine & Toolchain Audit",
+  "generatedAtUtc": "2026-12-06T16:39:50Z",
+  "passedAllChecks": false,
+  "errors": [
+    "Broken public asset references: ['data/audit/data_catalog.json', 'data/audit/phase1_final_audit_report.md', 'data/processed/gis/iran_ramsar_points_16_no_polygon.geojson', 'data/processed/gis/iran_ramsar_points_28.geojson', 'data/processed/gis/iran_ramsar_polygons_12.geojson', 'data/processed/gis/neighboring_transboundary_context_8.geojson']"
+  ],
+  "scientificAndAssetIntegrity": {
+    "ramsarSitesVerified": 28,
+    "officialTotalAreaHa": 1494451.18,
+    "vectorPolygonSites": 12,
+    "pointOnlyNoPolygonSites": 16,
+    "officialCentroids": 28,
+    "referencedPublicAssetsVerified": 40,
+    "brokenAssetsCount": 6,
+    "zeroByteAssetsCount": 0,
+    "zeroMockViolations": []
+  },
+  "bilingualAndEncoding": {
+    "utf8FilesAudited": 90,
+    "bomFiles": [],
+    "replacementCharFiles": [],
+    "topLevelDictionarySections": [
+      "dashboard",
+      "footer",
+      "meta",
+      "pages",
+      "provenance",
+      "routes"
+    ],
+    "bilingualSectionParity": true
+  },
+  "accessibilitySecurityAndCreator": {
+    "wcagContrastRatios": {
+      "light_bg_vs_text": 14.57,
+      "light_surface_vs_text": 15.67,
+      "light_surface_vs_primary": 7.34,
+      "dark_bg_vs_text": 16.08,
+      "dark_surface_vs_text": 14.15,
+      "dark_surface_vs_primary": 7.95
+    },
+    "secretScanHits": [],
+    "unsafeExternalLinks": [],
+    "creatorTokensVerified": true
+  },
+  "productionBundleAndDistBudget": {
+    "totalDistSizeMb": 108.5,
+    "distFolderBreakdownMb": {
+      "(root)": 0.01,
+      "assets": 2.78,
+      "data": 5.79,
+      "icons": 0.16,
+      "imagery": 7.37,
+      "maps": 25.73,
+      "official-docs": 39.69,
+      "official-maps": 19.17,
+      "wetland-photos": 7.79
+    },
+    "largestSingleFileInDist": {
+      "path": "official-docs/IR2369RIS_1901_en.pdf",
+      "sizeMb": 7.71
+    },
+    "bundles": [
+      {
+        "file": "data-phase3-ramsar-DwVuk2AC.js",
+        "rawKb": 328.8,
+        "gzipKb": 52.17
+      },
+      {
+        "file": "data-phase5-biodiversity-BFZA6jgn.js",
+        "rawKb": 134.24,
+        "gzipKb": 16.44
+      },
+      {
+        "file": "data-phase8-diagnostics-DaKQQhmF.js",
+        "rawKb": 295.44,
+        "gzipKb": 20.07
+      },
+      {
+        "file": "data-spatial-monitoring-CId7Hk93.js",
+        "rawKb": 728.15,
+        "gzipKb": 74.59
+      },
+      {
+        "file": "index-BHM40Utl.css",
+        "rawKb": 55.12,
+        "gzipKb": 9.12
+      },
+      {
+        "file": "index-BpDxzIEw.js",
+        "rawKb": 317.02,
+        "gzipKb": 86.53
+      },
+      {
+        "file": "maplibre-vendor-BzHvU7Mt.js",
+        "rawKb": 782.86,
+        "gzipKb": 210.92
+      },
+      {
+        "file": "maplibre-vendor-MGNviBeR.css",
+        "rawKb": 63.93,
+        "gzipKb": 8.98
+      },
+      {
+        "file": "react-vendor-B0Bpp3mp.js",
+        "rawKb": 138.56,
+        "gzipKb": 44.28
+      }
+    ]
+  }
+}
