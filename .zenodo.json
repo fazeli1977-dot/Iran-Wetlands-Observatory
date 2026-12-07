@@ -1,0 +1,42 @@
+{
+  "title": "Iran Wetlands Observatory (IWO): Open Scientific Spatial-Ecological & Satellite Monitoring Platform for Iran's 28 Ramsar Wetlands",
+  "upload_type": "software",
+  "publication_date": "2026-12-07",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Fazeli Sani, Alireza",
+      "affiliation": "Independent Environmental & Geospatial Software Researcher"
+    }
+  ],
+  "description": "<p><strong>Iran Wetlands Observatory (IWO)</strong> is an open-source, bilingual (Persian/English), zero-mock scientific geospatial and ecological monitoring platform covering all <strong>28 official Ramsar Sites of Iran</strong> (54 constituent wetland units, ~1.69 million hectares, synchronized with Ramsar Sites Information Service - RSIS).</p><p><strong>Key Scientific & Technical Capabilities:</strong></p><ul><li><strong>Authoritative GIS Registry:</strong> 12 official multi-polygon Ramsar boundaries + 16 official point centroids & archival boundary maps with verified RSIS site IDs and Montreux Record status (6 sites).</li><li><strong>Satellite & Hydro-Climatic Telemetry:</strong> Multi-temporal Sentinel-2 optical water/vegetation indices (NDWI, MNDWI, NDVI), ERA5 / Open-Meteo hydro-climatic time series, and ecological risk indicators.</li><li><strong>Biodiversity & Conservation Catalog:</strong> Verified species occurrences and conservation statuses sourced from GBIF, iNaturalist, and IUCN categories.</li><li><strong>Cloud-Edge & Offline Android Architecture:</strong> React + TypeScript + Leaflet geospatial web application deployed on Cloudflare Pages & Workers AI, accompanied by an offline-capable Android APK (Capacitor).</li></ul>",
+  "keywords": [
+    "Iran Wetlands",
+    "Ramsar Convention",
+    "Wetland Ecology",
+    "Remote Sensing",
+    "Sentinel-2",
+    "NDWI",
+    "NDVI",
+    "Montreux Record",
+    "GIS",
+    "Environmental Monitoring",
+    "Biodiversity",
+    "Hydrology",
+    "Open Science"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://iran-wetlands-observatory.pages.dev",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/fazeli1977-dot/iran-wetlands-observatory",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
