@@ -1,0 +1,16 @@
+{
+  "cacheVersion": "iwo-field-v1-043759e0fb7b",
+  "generatedAtUtc": "2026-12-06T18:47:47.124094+00:00",
+  "appId": "ir.wetlands.observatory",
+  "precacheCoreAssetCount": 31,
+  "bundledOfflineAssetCountInApk": 302,
+  "bundledOfflineTotalBytes": 113687264,
+  "capabilities": {
+    "ramsarSites28RegistryOffline": true,
+    "officialVectorPolygons12Offline": true,
+    "officialRsisCentroids28Offline": true,
+    "sentinel2LocalPreviews112BundledInApk": true,
+    "offlineWgs84VectorBasemap": true,
+    "opportunisticTileAndMediaRuntimeCache": true
+  }
+}
