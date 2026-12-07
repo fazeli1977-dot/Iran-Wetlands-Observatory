@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Iran Wetlands Observatory (IWO) in research or conservation planning, please cite it as below."
+title: "Iran Wetlands Observatory (IWO): Bilingual Scientific WebGIS & Ecological Intelligence Platform for Iran's 28 Ramsar Sites"
+version: "1.0.0"
+date-released: "2026-12-07"
+url: "https://iran-wetlands-observatory.pages.dev"
+repository-code: "https://github.com/fazeli1977-dot/iran-wetlands-observatory"
+license: "MIT"
+authors:
+  - family-names: "Fazeli Sani"
+    given-names: "Alireza"
+    email: "alirezafazeli@live.com"
+keywords:
+  - "Ramsar Convention"
+  - "Iran Wetlands"
+  - "WebGIS"
+  - "Remote Sensing"
+  - "Sentinel-2"
+  - "Ecological Informatics"

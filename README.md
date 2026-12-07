@@ -1,111 +1,161 @@
 # Iran Wetlands Observatory (IWO)
 
-**Bilingual (Persian RTL / English LTR) Scientific WebGIS, Remote-Sensing & Ecological Intelligence Platform for All 28 Official Ramsar Sites of Iran**
+**Scientific Bilingual (English LTR / Persian RTL) WebGIS, Remote-Sensing & Analytical AI Platform for All 28 Official Iranian Ramsar Wetlands**
 
-- **Live Permanent Web Application (Cloudflare Pages):** [https://iran-wetlands-observatory.pages.dev](https://iran-wetlands-observatory.pages.dev)
-- **Live Ecological AI Diagnostic Gateway (Cloudflare Workers AI):** [https://iwo-ai-diagnostic-gateway.fazeli1977-cf.workers.dev](https://iwo-ai-diagnostic-gateway.fazeli1977-cf.workers.dev)
-- **Android Field Application (Signed APK v1.0.0 — 96.13 MiB):** [Download `Iran-Wetlands-Observatory-v1.0.0.apk`](https://github.com/fazeli1977-dot/Iran-Wetlands-Observatory/releases/download/v1.0.0/Iran-Wetlands-Observatory-v1.0.0.apk)
-- **APK SHA-256 Checksum:** `15bbc6f914d630362044bb4a4cff5f99d83e3499112122b69b8886cad1ef5b20`
+[![RSIS Registry](https://img.shields.io/badge/Ramsar_RSIS-28_Official_Sites_(2026--11--13)-0b5d7a)](https://iran-wetlands-observatory.pages.dev)
+[![Scientific Policy](https://img.shields.io/badge/Data_Integrity-Zero_Mock_%2F_Full_Provenance-1b7f5c)](https://iran-wetlands-observatory.pages.dev/#/methodology)
+[![Live Cloudflare Pages](https://img.shields.io/badge/Live_Demo-Cloudflare_Pages-f38020)](https://iran-wetlands-observatory.pages.dev)
+[![Workers AI Gateway](https://img.shields.io/badge/Edge_AI-Cloudflare_Workers_AI-d97706)](https://iwo-ai-diagnostic-gateway.fazeli1977-cf.workers.dev/api/health)
+[![Android APK](https://img.shields.io/badge/Android_APK-v1.0.0_Offline_Ready-3ddc84)](https://github.com/fazeli1977-dot/Iran-Wetlands-Observatory/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-slate)](LICENSE)
 
----
+![Iran Wetlands Observatory Social Preview](docs/screenshots/social-preview-1280x640.png)
 
-## 1. Mission & Non-Negotiable Scientific Governance
+## 1. Live Cloud Deployment & Android APK Release
 
-**Iran Wetlands Observatory (IWO)** delivers cross-validated, provenance-tracked registry, spatial, taxonomic, hydro-climatic, satellite, and scenario-modeling intelligence across **all 28 wetlands of international importance in Iran** designated under the Ramsar Convention (from `IR36` Miankaleh Peninsula to recent designations `IR2369` Zarivar, `IR2539` Barm Alvan, `IR2558` Gandoman, and `IR2601` Gahar Lake — totaling **1,494,451.18 hectares**).
+| Distribution Channel | Endpoint / Artifact | Verification & Notes |
+| :--- | :--- | :--- |
+| **Permanent Live Web App** | [https://iran-wetlands-observatory.pages.dev](https://iran-wetlands-observatory.pages.dev) | Hosted on **Cloudflare Pages** (Global Edge CDN, HTTPS, SPA & PWA caching) |
+| **Analytical AI Edge Gateway** | [https://iwo-ai-diagnostic-gateway.fazeli1977-cf.workers.dev/api/health](https://iwo-ai-diagnostic-gateway.fazeli1977-cf.workers.dev/api/health) | **Cloudflare Workers + Workers AI** conditional ecological scenario engine |
+| **Android Mobile App (APK)** | [`Iran-Wetlands-Observatory-v1.0.0.apk`](https://github.com/fazeli1977-dot/Iran-Wetlands-Observatory/releases/latest) | **96.13 MiB** Capacitor Android package with bundled offline dataset & maps |
+| **Production Web Bundle** | `web-app/` | Pre-built static production distribution with verified JSON, GeoJSON & official PDFs |
 
-Every module enforces five strict scientific rules:
+### Cryptographic Checksum Verification (Android APK)
 
-1. **Zero Mock / Zero Synthetic Data Policy:** No placeholder numbers, synthetic polygons, fabricated charts, or stock imagery exist anywhere in the platform. Every metric carries explicit source attribution, reference date, license, and deterministic derivation methodology. Where authoritative records do not exist, the UI explicitly renders **`Data Not Available`**.
-2. **Official RSIS Authority & Legal Designation Separation:** All 28 site profiles are cross-validated against the official Ramsar Sites Information Service (`RSIS` 34-column export dated `2026-11-13`) and 27 standalone Ramsar Information Sheets (`RIS`, noting transparently that standalone `IR1940RIS.pdf` for Kani Barazan is absent from the official archive while its tabular RSIS record and official vector polygon are verified). Legal statuses — **Ramsar Site**, **UNESCO MAB Biosphere Reserve** (8 overlapping sites), **UNESCO World Heritage Site** (0 overlaps), and **Montreux Record** (6 active priority sites + 1 restored/removed site `IR49` Alagol/Almagol/Ajigol) — are never conflated.
-3. **Critical GIS Spatial Join Integrity (`v_idris != Ramsar Site No.`):** In Ramsar GeoServer/GeoNode shapefiles (`sites.zip` and `features_param_idrvis.zip`), `v_idris` is an internal RIS version identifier, **never** the Ramsar Site Number. Spatial layers are joined exclusively via verified site-name mapping, Iran bounding-box validation, and RSIS coordinate containment checks. **12 sites** with official vector shapefiles render authoritative polygons (`EPSG:4326`), while the **16 sites** lacking official archive shapefiles render verified RSIS centroids paired with 27 official static registry maps (`PDF/JPG/PNG/BMP`) — zero hand-drawn or approximated boundaries.
-4. **Taxonomic Monographs vs. Citizen/Global Occurrence Separation:** **1,688 unique scientific taxa** (`3,577` site-taxon records) and **215 cataloged scientific studies** extracted from RIS flora/fauna annexes, taxonomic monographs (`IR38taxo.pdf`, `IR41taxo.pdf`), management plans, COP7–COP15 national reports, and RAM advisory missions are strictly separated from external observational feeds (`GBIF` live API occurrences).
-5. **Conditional Multi-Year AI Scenarios:** Quantitative ecological stress/resilience indices coupled with **Cloudflare Workers AI** generate **conditional multi-year projections** grounded in documented hydro-climatic trends — explicitly disclosing inputs, data dates, assumptions, uncertainty bounds, and mandatory specialist field-review disclaimers.
+- **Package Filename:** `Iran-Wetlands-Observatory-v1.0.0.apk`
+- **Package Size:** `96.13 MiB`
+- **SHA-256 Checksum:** `15bbc6f914d630362044bb4a4cff5f99d83e3499112122b69b8886cad1ef5b20`
 
----
+Verify the downloaded APK integrity in PowerShell before installing on Android:
 
-## 2. System Architecture & Eight Specialized Modules
-
-| # | Module | Core Capabilities & Verified Data Scope |
-|---|---|---|
-| 1 | **National Dashboard** | Cross-validated KPIs for all 28 sites (`1,494,451.18 ha`), provincial & wetland-type distribution, Ramsar Criteria 1–9 matrix, Montreux Record tracker (`6 active + 1 restored`), threat & ecosystem-service breakdowns. |
-| 2 | **Interactive WebGIS Atlas** | Multi-layer MapLibre GL WebGIS featuring 12 official vector boundaries, 16 official RSIS point markers, 8 neighboring transboundary context wetlands, geodesic area comparison, and embedded official static registry maps. |
-| 3 | **Wetlands Explorer** | Real-time bilingual search, sorting, and multi-faceted filtering across province, wetland system, Ramsar criteria, Montreux status, management plan status, UNESCO MAB overlap, and spatial/document coverage. |
-| 4 | **Wetland Dossier (28 Sites)** | Dedicated dossier per wetland (`#/wetland/IR36` .. `#/wetland/IR2601`): RSIS 34-column metadata, inline PDF/map viewer (`RIS`, `RAM`, `COP`, management plans), legal overlap audit, threats, and verified Wikimedia Commons (`CC0/CC-BY/CC-BY-SA`) photography with author attribution. |
-| 5 | **Biodiversity & Studies** | Searchable catalog of `1,688` documented taxa and `215` scientific/official publications vs. live `GBIF` occurrence queries with explicit methodological distinction. |
-| 6 | **Monitoring & Temporal Comparison** | Multi-year Sentinel-2 L2A seasonal surface-water visual comparison (`112` verified scenes with acquisition date, sensor, cloud cover & spatial resolution) alongside `1981–2025` ERA5 / Open-Meteo precipitation, temperature, water-balance, and aridity OLS trend analytics. |
-| 7 | **AI Diagnostic & Scenarios** | Deterministic ecological risk scoring + **Cloudflare Workers AI** bilingual executive synthesis, risk matrix, 3-to-5-year conditional hydrological scenarios, and restoration recommendations flagged for expert review. |
-| 8 | **Sources & Methodology** | Complete data catalog of the 3 baseline archives, SHA-256 provenance audit, `v_idris` GIS rule documentation, external API licenses/rate-limits, and gap transparency ledger. |
-
----
-
-## 3. Multi-Platform Delivery (Cloudflare Edge, Local Web Bundle & Android APK)
-
-### A. Instant Online Access
-Open [https://iran-wetlands-observatory.pages.dev](https://iran-wetlands-observatory.pages.dev) in any desktop, tablet, or mobile browser (PWA offline-capable Service Worker included).
-
-### B. Android APK Installation (Offline-Ready Field Companion)
-1. Download [**Iran-Wetlands-Observatory-v1.0.0.apk**](https://github.com/fazeli1977-dot/Iran-Wetlands-Observatory/releases/download/v1.0.0/Iran-Wetlands-Observatory-v1.0.0.apk) from GitHub Releases (or check `releases/release-manifest.json`).
-2. Verify SHA-256 checksum (`releases/Iran-Wetlands-Observatory-v1.0.0.apk.sha256`):
 ```powershell
 Get-FileHash .\Iran-Wetlands-Observatory-v1.0.0.apk -Algorithm SHA256
+# Expected: 15BBC6F914D630362044BB4A4CFF5F99D83E3499112122B69B8886CAD1EF5B20
 ```
-3. Transfer to your Android device (Android 8.0+) and install. All 28 wetland dossiers, GIS vector polygons, biodiversity catalogs, and Sentinel-2 baseline previews are bundled for offline field inspection, while live GBIF, Open-Meteo, and Cloudflare Workers AI diagnostics connect seamlessly when online.
 
-### C. Running the Standalone Compiled Web Package Locally
-This public distribution includes the pre-compiled production web application inside `web-app/` plus zero-dependency local launchers:
+## 2. Scientific Governance & Non-Negotiable Data Integrity Rules
+
+**Iran Wetlands Observatory (IWO)** enforces four strict scientific and geospatial invariants verified by automated pre-release audits:
+
+1. **Zero Mock / Synthetic Data Policy (`Full Data Provenance`):** No placeholder numbers, synthetic charts, fabricated coordinates, or approximated polygon boundaries exist anywhere in the platform. Every indicator, document, image, species record, and scenario displays its authoritative source, publication/retrieval date, license, and computation method. Where an official record does not exist in primary archives (for example, the missing standalone `IR1940RIS.pdf` for **Kani Barazan**), the system explicitly reports `Data Not Available`.
+2. **Authoritative Ramsar Registry & Legal Status Disambiguation:** All **28 official Iranian Ramsar Sites** (`IR36` Miankaleh through `IR2601` Lake Gahar, totaling **1,494,451.18 ha** in the official RSIS `2026-11-13` export) are cross-validated without conflating legal regimes: **Ramsar Sites (28)**, **Montreux Record** (**6 currently active** + **1 rehabilitated and removed**: `IR43` Alagol, Ulmagol & Ajigol Lakes), **UNESCO Biosphere Reserves (8 documented overlaps)**, and **UNESCO World Heritage Sites (0 overlaps among the 28 Ramsar wetlands)**.
+3. **Critical GIS Join Rule (`v_idris != Ramsar Site No.`):** In official Ramsar GeoNode/GeoServer shapefiles (`sites.zip` and `features_param_idrvis.zip`), `v_idris` is an internal RIS version identifier rather than the Ramsar Site Number. IWO enforces verified name, extent, and containment joins across the **12 official vector polygon boundaries (`EPSG:4326`)** and serves the remaining **16 sites lacking official vector shapefiles** via authoritative RSIS reference coordinates paired with **37 official archival registration maps (`PDF/JPG/PNG/BMP`)**.
+4. **Taxonomic Monographs vs. Observational Occurrence Separation:** IWO maintains strict epistemic separation between **1,688 documented taxa across 215 scientific and official RIS/taxonomic studies** (`IR38taxo.pdf`, `IR41taxo.pdf`, `IR38_lit*.pdf`, and 27 `RIS` dossiers) and external global occurrence datasets (such as GBIF or iNaturalist), preserving author, publication date, geographic scope, and source citation.
+
+## 3. Platform Architecture & Eight Core Scientific Modules
+
+| # | Module | Route | Key Verified Capabilities & Data Scope |
+| :-: | :--- | :--- | :--- |
+| 1 | **National Dashboard** | `#/` | 28-site national synthesis (`1,494,451.18 ha`), Montreux tracker, provincial & wetland-type metrics, GIS/RIS completeness matrix |
+| 2 | **Interactive WebGIS Atlas** | `#/atlas` | MapLibre GL JS multi-layer cartography: 12 official vector polygons, 16 RSIS centroids, 8 neighboring transboundary wetlands, geodesic area audit |
+| 3 | **Wetlands Explorer** | `#/explorer` | Real-time search, multi-criteria filtering (province, Ramsar Criteria 1-9, Montreux status, management plan, spatial/document tier) |
+| 4 | **Wetland Dossier** | `#/wetland/:id` | Per-site registry profile, embedded viewer for official `RIS`/`RAM`/`COP`/management PDFs & static maps, 48 licensed Wikimedia/official photos |
+| 5 | **Biodiversity & Studies** | `#/biodiversity` | 1,688 documented species taxa & 215 studies with strict separation between formal taxonomic monographs and observational records |
+| 6 | **Monitoring & Comparison** | `#/monitoring` | ERA5 / Open-Meteo hydro-climatic series & Sentinel-2 L2A STAC imagery metadata with mandatory date, sensor, cloud-cover & resolution tags |
+| 7 | **AI Diagnostic & Scenarios** | `#/diagnostics` | Deterministic quantitative stress core + Cloudflare Workers AI conditional multi-year scenarios with explicit assumptions, uncertainty & expert-review notice |
+| 8 | **Sources & Methodology** | `#/methodology` | Cryptographic 3-archive catalog, deduplication ledger, index formulas, open-data licenses, and transparent archival limitation registry |
+
+## 4. High-Resolution Platform Screenshots (English LTR Web & Android Mobile)
+
+### 4.1. National Dashboard (Light)
+
+> Executive scientific overview of Iran's 28 official Ramsar wetlands (IR36-IR2601), registered surface area, spatial polygon vs. point coverage, and Zero-Mock policy verification.
+
+![National Dashboard (Light)](docs/screenshots/01-national-dashboard-en-light.png)
+
+### 4.2. National Dashboard (Dark)
+
+> Cross-validated national KPIs across all 28 Iranian Ramsar sites (1,494,451.18 ha), Montreux conservation alerts, UNESCO MAB overlaps, and RSIS archive provenance in dark mode.
+
+![National Dashboard (Dark)](docs/screenshots/02-national-dashboard-en-dark.png)
+
+### 4.3. Interactive WebGIS Atlas (12 Polygons + 16 RSIS Points)
+
+> MapLibre GL JS spatial observatory displaying 12 official vector polygons (EPSG:4326), 16 authoritative RSIS centroids, 8 transboundary context wetlands, and strict v_idris separation.
+
+![Interactive WebGIS Atlas (12 Polygons + 16 RSIS Points)](docs/screenshots/03-interactive-webgis-atlas-en.png)
+
+### 4.4. Wetlands Explorer & Multi-Faceted Filters
+
+> Instant filtering and sorting across all 28 designations by province, wetland class, Ramsar Criteria (1-9), Montreux Record status, management plan availability, and data coverage.
+
+![Wetlands Explorer & Multi-Faceted Filters](docs/screenshots/04-wetlands-explorer-filters-en.png)
+
+### 4.5. Wetland Dossier - Lake Urmia (IR38)
+
+> Full ecological and legal registry profile for Lake Urmia (IR38), integrating official RIS/RAM/COP archival PDFs, UNESCO Biosphere Reserve distinction, hydrological threats, and licensed media.
+
+![Wetland Dossier - Lake Urmia (IR38)](docs/screenshots/05-wetland-dossier-urmia-ir38-en.png)
+
+### 4.6. Wetland Dossier - Kani Barazan (IR1940 Transparent Gap)
+
+> Explicit provenance disclosure demonstrating the Zero-Mock policy where standalone IR1940RIS.pdf is absent from the archive while verified RSIS tabular metadata and official vector GIS remain active.
+
+![Wetland Dossier - Kani Barazan (IR1940 Transparent Gap)](docs/screenshots/06-wetland-dossier-kanibarazan-ir1940-en.png)
+
+### 4.7. Biodiversity, Taxonomic Studies & GBIF Separation
+
+> Searchable repository of 1,688 documented species taxa and 215 scientific/RIS studies, strictly separating formal taxonomic monographs from external observational occurrence records.
+
+![Biodiversity, Taxonomic Studies & GBIF Separation](docs/screenshots/07-biodiversity-and-studies-en.png)
+
+### 4.8. Sentinel-2 L2A & ERA5 Hydro-Climatic Monitoring
+
+> Controlled time-series and satellite observation workspace pairing ERA5 / Open-Meteo climate trends with Sentinel-2 L2A metadata (acquisition date, sensor, cloud cover, and spatial resolution).
+
+![Sentinel-2 L2A & ERA5 Hydro-Climatic Monitoring](docs/screenshots/08-monitoring-sentinel2-climate-en.png)
+
+### 4.9. Conditional Ecological Risk & AI Diagnostic Scenarios
+
+> Evidence-grounded risk matrix and conditional multi-year scenarios powered by Cloudflare Workers AI, complete with explicit input provenance, uncertainty bounds, and mandatory expert scientific review.
+
+![Conditional Ecological Risk & AI Diagnostic Scenarios](docs/screenshots/09-ai-diagnostic-workers-ai-en.png)
+
+### 4.10. Data Provenance, Methodology & Archive Audit Ledger
+
+> Full inventory of the three foundational Ramsar/GeoServer archives, deduplication rules, geodesic area formulas, external service licenses, and documented archival limitations.
+
+![Data Provenance, Methodology & Archive Audit Ledger](docs/screenshots/10-sources-and-methodology-en.png)
+
+### 4.11. Android Mobile View - National Dashboard (Dark)
+
+> Executive scientific overview of Iran's 28 official Ramsar wetlands (IR36-IR2601), registered surface area, spatial polygon vs. point coverage, and Zero-Mock policy verification.
+
+![Android Mobile View - National Dashboard (Dark)](docs/screenshots/11-mobile-android-dashboard-en.png)
+
+### 4.12. Android Mobile View - Lake Urmia Dossier (Light)
+
+> Capacitor-packaged Android responsive layout optimized for field inspections, offline archival lookup, bottom-tab navigation, and touch-friendly conservation status cards.
+
+![Android Mobile View - Lake Urmia Dossier (Light)](docs/screenshots/12-mobile-android-dossier-en.png)
+
+## 5. Public Release Repository Contents & Offline Static Preview
+
+```text
+Iran-Wetlands-Observatory/
+|-- web-app/                  # Complete production static web build + verified GeoJSON/JSON/PDFs
+|-- docs/                     # Scientific & technical documentation + 13 high-res EN screenshots
+|-- LICENSE                   # MIT Open-Source Software License
++-- README.md                 # Comprehensive English release, architecture & verification guide
+```
+
+To inspect the packaged production web build locally without any external build step:
+
 ```bash
-python3 run_observatory_local.py
-# Or on Windows, double-click: Start-Observatory-Windows.bat
+python -m http.server 4173 --directory web-app
+# Open http://127.0.0.1:4173 in any modern browser
 ```
 
----
+## 6. Technical & Scientific Documentation Index
 
-## 4. High-Resolution Platform Screenshots (Web RTL/LTR & Mobile)
+| Document | Scope |
+| :--- | :--- |
+| [`docs/TECHNICAL_AND_SCIENTIFIC_ARCHITECTURE.md`](docs/TECHNICAL_AND_SCIENTIFIC_ARCHITECTURE.md) | Iran Wetlands Observatory (IWO) — Scientific & Technical Architecture |
 
-### 1. National Dashboard (Persian RTL — 28 Official Iranian Ramsar Sites)
-![National Dashboard (Persian RTL — 28 Official Iranian Ramsar Sites)](docs/screenshots/01-national-dashboard-fa-rtl.png)
+## 7. Creator, Scientific Stewardship & License
 
-### 2. National Dashboard (English LTR — Cross-Validated RSIS Indicators)
-![National Dashboard (English LTR — Cross-Validated RSIS Indicators)](docs/screenshots/02-national-dashboard-en-ltr.png)
-
-### 3. Interactive WebGIS Atlas (12 Official Vector Polygons + 16 RSIS Point Sites)
-![Interactive WebGIS Atlas (12 Official Vector Polygons + 16 RSIS Point Sites)](docs/screenshots/03-interactive-webgis-atlas.png)
-
-### 4. Wetlands Explorer (Instant Search, Ramsar Criteria & Montreux Filtering)
-![Wetlands Explorer (Instant Search, Ramsar Criteria & Montreux Filtering)](docs/screenshots/04-wetlands-explorer-filters.png)
-
-### 5. Wetland Dossier — Lake Urmia (IR38: RSIS Registry, UNESCO MAB & RIS Documents)
-![Wetland Dossier — Lake Urmia (IR38: RSIS Registry, UNESCO MAB & RIS Documents)](docs/screenshots/05-wetland-dossier-urmia-ir38.png)
-
-### 6. Wetland Dossier — Kani Barazan (IR1940: Transparent Missing RIS PDF Audit & Official Vector Polygon)
-![Wetland Dossier — Kani Barazan (IR1940: Transparent Missing RIS PDF Audit & Official Vector Polygon)](docs/screenshots/06-wetland-dossier-kanibarazan-ir1940-gap.png)
-
-### 7. Biodiversity & Scientific Studies (1,688 Taxa & 215 Studies Separated from GBIF Occurrences)
-![Biodiversity & Scientific Studies (1,688 Taxa & 215 Studies Separated from GBIF Occurrences)](docs/screenshots/07-biodiversity-and-studies.png)
-
-### 8. Temporal Satellite & Hydro-Climate Monitoring (Sentinel-2 L2A & ERA5/Open-Meteo Series)
-![Temporal Satellite & Hydro-Climate Monitoring (Sentinel-2 L2A & ERA5/Open-Meteo Series)](docs/screenshots/08-monitoring-sentinel2-climate.png)
-
-### 9. AI Ecological Diagnostic & Conditional Multi-Year Scenarios (Cloudflare Workers AI)
-![AI Ecological Diagnostic & Conditional Multi-Year Scenarios (Cloudflare Workers AI)](docs/screenshots/09-ai-diagnostic-workers-ai.png)
-
-### 10. Sources, Data Provenance & GIS Methodology (v_idris Join Rule & 3 Official Archives)
-![Sources, Data Provenance & GIS Methodology (v_idris Join Rule & 3 Official Archives)](docs/screenshots/10-sources-and-methodology.png)
-
-### 11. Android & Mobile Responsive Viewport (412x915 HiDPI with Bottom Field Navigation)
-![Android & Mobile Responsive Viewport (412x915 HiDPI with Bottom Field Navigation)](docs/screenshots/11-mobile-android-responsive-view.png)
-
----
-
-## 5. Creator & Scientific Software Engineering Attribution
-
-- **Creator & Lead Architect:** Alireza Fazeli Sani
+- **Architect & Lead Developer:** **Alireza Fazeli Sani**
 - **Email:** [alirezafazeli@live.com](mailto:alirezafazeli@live.com)
 - **GitHub:** [https://github.com/fazeli1977-dot](https://github.com/fazeli1977-dot)
 - **LinkedIn:** [https://www.linkedin.com/in/alireza-fazeli-sani-a7b41644/](https://www.linkedin.com/in/alireza-fazeli-sani-a7b41644/)
-
----
-
-## 6. License & Data Rights
-
-Platform executable package and software engineering artifacts are distributed under the **MIT License** (`LICENSE`). Official Ramsar Convention RSIS records, RIS documents, national COP reports, and Wikimedia Commons media retain their respective official open-registry and Creative Commons (`CC0`, `CC-BY`, `CC-BY-SA`) attributions.
+- **License:** Released under the [MIT License](LICENSE). Official Ramsar Convention (`RSIS`) archival documents, maps, and licensed Wikimedia Commons photographs retain their respective upstream attributions and open licenses as documented per record inside the platform.
